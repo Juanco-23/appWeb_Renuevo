@@ -12,12 +12,18 @@ For each operation, there is a wrapper hook that can be used to call the operati
 
 Here are all of the hooks that get generated:
 ```ts
-import { useCreateEventDefault, useGetEvent } from '@dataconnect/generated/react';
+import { useCreateEventDefault, useUpdateEvent, useDeleteEvent, useGetEvent, useListEventsInOrder } from '@dataconnect/generated/react';
 // The types of these hooks are available in react/index.d.ts
 
 const { data, isPending, isSuccess, isError, error } = useCreateEventDefault();
 
+const { data, isPending, isSuccess, isError, error } = useUpdateEvent(updateEventVars);
+
+const { data, isPending, isSuccess, isError, error } = useDeleteEvent(deleteEventVars);
+
 const { data, isPending, isSuccess, isError, error } = useGetEvent(getEventVars);
+
+const { data, isPending, isSuccess, isError, error } = useListEventsInOrder();
 
 ```
 
@@ -56,14 +62,23 @@ If a user is not using a supported framework, they can use the generated SDK dir
 Here's an example of how to use it with the first 5 operations:
 
 ```js
-import { createEventDefault, getEvent } from '@dataconnect/generated';
+import { createEventDefault, updateEvent, deleteEvent, getEvent, listEventsInOrder } from '@dataconnect/generated';
 
 
 // Operation CreateEventDefault: 
 const { data } = await CreateEventDefault(dataConnect);
 
+// Operation updateEvent:  For variables, look at type UpdateEventVars in ../index.d.ts
+const { data } = await UpdateEvent(dataConnect, updateEventVars);
+
+// Operation deleteEvent:  For variables, look at type DeleteEventVars in ../index.d.ts
+const { data } = await DeleteEvent(dataConnect, deleteEventVars);
+
 // Operation GetEvent:  For variables, look at type GetEventVars in ../index.d.ts
 const { data } = await GetEvent(dataConnect, getEventVars);
+
+// Operation listEventsInOrder: 
+const { data } = await ListEventsInOrder(dataConnect);
 
 
 ```

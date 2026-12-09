@@ -34,11 +34,65 @@
 #  }
 
 mutation CreateEventDefault @auth(level: PUBLIC, insecureReason: "Anyone can create an event.") {
-    event_insert(data: {
+    evento1: event_insert(data: {
         idEvent: "1"
-        name: "Evento de prueba"
+        name: "ANIVERSARIO DE RENUEVO"
         imageUrl: "https://www.example.com/image.jpg"
-        description: "Este es un evento de prueba"
-        eventDate: "2023-06-01T10:00:00Z"
+        description: "DIA DEL 10 ANIVERSARIO DE RENUEVO"
+        eventDate: "2026-12-10T10:00:00-05:00"
+    })
+    evento2: event_insert(data: {
+        idEvent: "2"
+        name: "FIESTA DE ACCION DE GRACIAS"
+        imageUrl: "https://www.example.com/image2.jpg"
+        description: "DIA 13 FIESTA DE ACCION DE GRACIAS"
+        eventDate: "2026-12-13T10:00:00-05:00"
+    })
+    evento3: event_insert(data: {
+        idEvent: "3"
+        name: "Culto de Navidad"
+        imageUrl: "https://www.example.com/image3.jpg"
+        description: "DIA 24 Culto de Navidad"
+        eventDate: "2026-12-24T10:00:00-05:00"
+    })
+    evento4: event_insert(data: {
+        idEvent: "4"
+        name: "Culto DE AÑO NUEVO"
+        imageUrl: "https://www.example.com/image4.jpg"
+        description: "DIA 31 Culto DE AÑO NUEVO"
+        eventDate: "2026-12-31T10:00:00-05:00"
+    })
+    evento5: event_insert(data: {
+        idEvent: "5"
+        name: "Culto"
+        imageUrl: "https://www.example.com/image5.jpg"
+        description: "Culto"
+        eventDate: "2026-12-02T10:00:00-05:00"
+    })
+    evento6: event_insert(data: {
+        idEvent: "6"
+        name: "Culto DE Jueves"
+        imageUrl: "https://www.example.com/image6.jpg"
+        description: "DIA 31 Culto DE AÑO NUEVO"
+        eventDate: "2026-11-30T10:00:00-05:00"
     })
 }
+
+# Mutaton para actualizar un evento
+mutation updateEvent($idEvent: String!, $name: String, $imageUrl: String, $description: String, $eventDate: Timestamp!) @auth(level: PUBLIC, insecureReason: "Anyone can update an event.") {
+    event_update( key: {idEvent: $idEvent},
+        data:{
+            name: $name
+            imageUrl: $imageUrl
+            description: $description
+            eventDate: $eventDate
+        })
+}
+
+
+
+#Mutation para eliminar un evento por id
+mutation deleteEvent($idEvent: String!) @auth(level: PUBLIC, insecureReason: "Anyone can delete an event."){
+ event_delete(key:{idEvent: $idEvent})    
+}
+

@@ -76,6 +76,8 @@
     #imageUrl
   #}
 #}
+
+# Query para obtener un evento por id
 query GetEvent ($idEvent: String!) @auth(level: PUBLIC, insecureReason: "Event details are publicly viewable." ){
   event (key:{ idEvent: $idEvent}){
     idEvent
@@ -85,3 +87,16 @@ query GetEvent ($idEvent: String!) @auth(level: PUBLIC, insecureReason: "Event d
     eventDate
   }
 }
+
+# Query para listar los evenos en orden descendente por fecha
+query listEventsInOrder @auth(level : PUBLIC, insecureReason: "Anyone can list events in order."){
+  events (orderBy: [{eventDate: ASC}]){
+    idEvent
+    name
+    imageUrl
+    description
+    eventDate
+  }
+}
+
+

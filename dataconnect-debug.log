@@ -1,97 +1,229 @@
-I1207 20:51:44.519577   20280 load.go:31] Reloading schema and connectors...
-I1207 20:51:44.546681   20280 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 295e] UpdateResources(): done
+I1208 15:23:11.515373   21416 load.go:31] Reloading schema and connectors...
+I1208 15:23:11.541622   21416 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 6ca6] UpdateResources(): done
 Main schema: sources: schema/schema.gql [252B] 
-Connector "example": sources: example/mutations.gql [1598B] example/queries.gql [2084B] 
-I1207 20:51:44.551274   20280 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
-I1207 20:51:44.558209   20280 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
-Generated sources: prelude.gql [94538B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] main\mutation.gql [3194B] 
-I1207 20:51:44.562412   20280 collector.go:107] connector "example" javascriptSdk wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
-Generated sources: index.d.ts [1962B] esm\index.esm.js [1437B] react\index.cjs.js [988B] react\package.json [460B] .guides/setup.md [1682B] esm\package.json [17B] index.cjs.js [1615B] package.json [853B] README.md [12334B] react\README.md [19096B] .guides/config.json [236B] react\index.d.ts [1129B] react\esm\package.json [17B] react\esm\index.esm.js [947B] .guides/usage.md [1743B] 
-I1207 20:51:44.566146   20280 installsdk.go:86] Running command: C:\Users\jdieg\AppData\Roaming\npm\pnpm.cmd link src\dataconnect-generated
-E1207 20:51:44.831963   20280 installsdk.go:88] Failed to install package: exit status 1
-I1207 20:51:44.831963   20280 load.go:109] Finished reloading
-I1207 20:51:44.832467   20280 dev.go:103] Listening on address (HTTP + gRPC): 127.0.0.1:9399
-I1207 20:51:44.832467   20280 dev.go:103] Listening on address (HTTP + gRPC): [::1]:9399
-I1207 20:51:46.957777   20280 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo bede] UpdateResources(): done
+Connector "example": sources: example/queries.gql [2397B] example/mutations.gql [2584B] 
+I1208 15:23:11.547085   21416 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+I1208 15:23:11.552372   21416 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: main\mutation.gql [3194B] prelude.gql [94538B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] 
+I1208 15:23:11.559563   21416 collector.go:107] connector "example" javascriptSdk wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+Generated sources: react\package.json [460B] react\esm\package.json [17B] index.cjs.js [2908B] README.md [20643B] react\index.d.ts [1988B] react\index.cjs.js [1721B] react\esm\index.esm.js [1631B] .guides/usage.md [2261B] .guides/setup.md [1682B] react\README.md [27455B] index.d.ts [3691B] package.json [853B] .guides/config.json [236B] esm\index.esm.js [2589B] esm\package.json [17B] 
+I1208 15:23:11.560435   21416 installsdk.go:86] Running command: C:\Users\jdieg\AppData\Roaming\npm\pnpm.cmd link src\dataconnect-generated
+E1208 15:23:11.834051   21416 installsdk.go:88] Failed to install package: exit status 1
+I1208 15:23:11.834051   21416 load.go:109] Finished reloading
+I1208 15:23:11.834743   21416 dev.go:103] Listening on address (HTTP + gRPC): 127.0.0.1:9399
+I1208 15:23:11.834743   21416 dev.go:103] Listening on address (HTTP + gRPC): [::1]:9399
+I1208 15:23:13.931264   21416 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 1334] UpdateResources(): done
 Main schema: sources: schema/schema.gql [252B] 
-Connector "example": sources: example/mutations.gql [1598B] example/queries.gql [2084B] 
-I1207 20:51:46.959756   20280 configure_emulator.go:21] ConfigureEmulator successed
+Connector "example": sources: example/queries.gql [2397B] example/mutations.gql [2584B] 
+I1208 15:23:13.933744   21416 configure_emulator.go:21] ConfigureEmulator successed
 Request: service_id:  "appwebrenuevo"
 connection_string:  "postgres://127.0.0.1:5432/fdcdb?sslmode=disable"
 database:  "fdcdb"
 
 Response: 
-I1207 21:13:46.283189   20280 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo bede] ExecuteGraphql  CreateEventDefault: invalid request. 
-Auth: admin
-Errors: [message:"unrecognized operation Mutation.event_incert"  locations:{line:16  column:3}  path:{values:{string_value:"event_incert"}}  extensions:{file:"input"}]
-sources: input [610B] 
-I1207 21:33:34.836291   20280 load.go:31] Reloading schema and connectors...
-I1207 21:33:34.898917   20280 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] UpdateResources(): done
+I1208 15:39:31.838361   21416 load.go:31] Reloading schema and connectors...
+I1208 15:39:31.921030   21416 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 20f6] UpdateResources(): done
 Main schema: sources: schema/schema.gql [252B] 
-Connector "example": sources: example/mutations.gql [1605B] example/queries.gql [2084B] 
-I1207 21:33:34.903594   20280 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
-I1207 21:33:34.910369   20280 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
-Generated sources: main\query.gql [1188B] main\mutation.gql [3194B] main\input.gql [7322B] prelude.gql [94538B] main\relation.gql [2666B] 
-I1207 21:33:34.914041   20280 collector.go:107] connector "example" javascriptSdk wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
-Generated sources: react\index.d.ts [1178B] react\package.json [460B] react\esm\package.json [17B] esm\package.json [17B] index.cjs.js [1678B] react\esm\index.esm.js [968B] react\README.md [19250B] index.d.ts [2032B] esm\index.esm.js [1479B] package.json [853B] README.md [12565B] react\index.cjs.js [1016B] .guides/config.json [236B] .guides/usage.md [1778B] .guides/setup.md [1682B] 
-I1207 21:33:34.918245   20280 installsdk.go:86] Running command: C:\Users\jdieg\AppData\Roaming\npm\pnpm.cmd link src\dataconnect-generated
-E1207 21:33:35.169086   20280 installsdk.go:88] Failed to install package: exit status 1
-I1207 21:33:35.169086   20280 load.go:109] Finished reloading
-I1207 21:34:28.650931   20280 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql mutation CreateEventDefault: succeeded. 
-I1207 21:40:19.546782   20280 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql  CreateEventDefault: invalid request. 
-Auth: admin
-Errors: [message:"unrecognized operation Mutation.event_incert"  locations:{line:16  column:3}  path:{values:{string_value:"event_incert"}}  extensions:{file:"input"}]
-sources: input [610B] 
-I1207 21:40:24.896566   20280 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql  CreateEventDefault: invalid request. 
-Auth: admin
-Errors: [message:"unrecognized operation Mutation.event_incert"  locations:{line:16  column:3}  path:{values:{string_value:"event_incert"}}  extensions:{file:"input"}]
-sources: input [610B] 
-I1207 21:40:35.737462   20280 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql  CreateEventDefault: invalid request. 
-Auth: admin
-Errors: [message:"unrecognized operation Mutation.event_incert"  locations:{line:16  column:3}  path:{values:{string_value:"event_incert"}}  extensions:{file:"input"}]
-sources: input [610B] 
-I1207 21:41:01.707349   20280 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql  CreateEventDefault: invalid request. 
-Auth: admin
-Errors: [message:"unrecognized operation Mutation.event_incert"  locations:{line:16  column:3}  path:{values:{string_value:"event_incert"}}  extensions:{file:"input"}]
-sources: input [610B] 
-I1207 21:43:35.346831   20280 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql  CreateEventDefault: invalid request. 
-Auth: admin
-Errors: [message:"unrecognized operation Mutation.event_incert"  locations:{line:16  column:3}  path:{values:{string_value:"event_incert"}}  extensions:{file:"input"}]
-sources: input [610B] 
-I1207 21:45:23.526124   20280 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql  CreateEventDefault: invalid request. 
-Auth: admin
-Errors: [message:"unrecognized operation Mutation.event_incert"  locations:{line:16  column:3}  path:{values:{string_value:"event_incert"}}  extensions:{file:"input"}]
-sources: input [610B] 
-I1207 21:46:54.359457   20280 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql  CreateEventDefault: invalid request. 
-Auth: admin
-Errors: [message:"unrecognized operation Mutation.event_incert"  locations:{line:16  column:3}  path:{values:{string_value:"event_incert"}}  extensions:{file:"input"}]
-sources: input [610B] 
-I1207 21:49:11.860329   20280 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql  CreateEventDefault: invalid request. 
-Auth: admin
-Errors: [message:"unrecognized operation Mutation.event_incert"  locations:{line:16  column:3}  path:{values:{string_value:"event_incert"}}  extensions:{file:"input"}]
-sources: input [610B] 
-W1207 21:55:36.128937   20280 engine.go:220] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql mutation CreateEventDefault: failed. 
-Auth: admin
-Errors: [message:"violates SQL unique constraint: event_pkey"  path:{values:{string_value:"event_insert"}}  extensions:{code:ALREADY_EXISTS  debug_details:"PostgreSQL runtime error (err_code: 23505): pq: duplicate key value violates unique constraint \"event_pkey\"\nWITH \"event_insert_temp\" AS (INSERT INTO \"public\".\"event\" (\"description\",\"event_date\",\"id_event\",\"image_url\",\"name\") VALUES ('Este es un evento de prueba',timestamptz '2023-06-01T10:00:00.000000Z','1','https://www.example.com/image.jpg','Evento de prueba') RETURNING jsonb_build_object('idEvent', \"id_event\") AS j) SELECT * FROM \"event_insert_temp\"\nParams: []"}]
-Data Fields: [event_insert]
-sources: input [610B] 
-W1207 21:55:41.226970   20280 engine.go:220] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql mutation CreateEventDefault: failed. 
-Auth: admin
-Errors: [message:"violates SQL unique constraint: event_pkey"  path:{values:{string_value:"event_insert"}}  extensions:{code:ALREADY_EXISTS  debug_details:"PostgreSQL runtime error (err_code: 23505): pq: duplicate key value violates unique constraint \"event_pkey\"\nWITH \"event_insert_temp\" AS (INSERT INTO \"public\".\"event\" (\"description\",\"event_date\",\"id_event\",\"image_url\",\"name\") VALUES ('Este es un evento de prueba',timestamptz '2023-06-01T10:00:00.000000Z','1','https://www.example.com/image.jpg','Evento de prueba') RETURNING jsonb_build_object('idEvent', \"id_event\") AS j) SELECT * FROM \"event_insert_temp\"\nParams: []"}]
-Data Fields: [event_insert]
-sources: input [610B] 
-I1207 22:18:44.334659   20280 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql mutation CreateEventDefault: succeeded. 
-I1207 22:59:49.546522   20280 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql query GetEvent: invalid request. 
+Connector "example": sources: example/mutations.gql [3045B] example/queries.gql [2397B] 
+I1208 15:39:31.926213   21416 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+I1208 15:39:31.932947   21416 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: prelude.gql [94538B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] main\mutation.gql [3194B] 
+I1208 15:39:31.936639   21416 collector.go:107] connector "example" javascriptSdk wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+Generated sources: index.d.ts [3735B] esm\package.json [17B] .guides/setup.md [1682B] README.md [20911B] react\esm\package.json [17B] esm\index.esm.js [2589B] index.cjs.js [2908B] react\index.d.ts [1988B] react\package.json [460B] react\index.cjs.js [1721B] react\esm\index.esm.js [1631B] react\README.md [27579B] .guides/config.json [236B] package.json [853B] .guides/usage.md [2261B] 
+I1208 15:39:31.940815   21416 installsdk.go:86] Running command: C:\Users\jdieg\AppData\Roaming\npm\pnpm.cmd link src\dataconnect-generated
+E1208 15:39:32.180733   21416 installsdk.go:88] Failed to install package: exit status 1
+I1208 15:39:32.185786   21416 load.go:109] Finished reloading
+I1208 15:42:14.547587   21416 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 20f6] ExecuteGraphql mutation deleteEvent: invalid request. 
 Auth: admin
 Errors: [message:"$idEvent (String) is missing"  extensions:{code:INVALID_ARGUMENT}]
-sources: input [3691B] 
-I1207 23:02:00.259756   20280 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql query GetEvent: succeeded. 
-I1207 23:02:16.024350   20280 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql query GetEvent: succeeded. 
-I1207 23:15:45.729799   20280 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql query GetEvent: succeeded. 
-I1207 23:16:07.054251   20280 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql query GetEvent: invalid request. 
+sources: input [5444B] 
+I1208 15:42:17.309113   21416 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 20f6] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1208 15:42:25.366626   21416 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 20f6] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1208 15:55:00.447422   21416 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 20f6] ExecuteGraphql mutation CreateEventDefault: invalid request. 
 Auth: admin
 
-Variables Set: [name]
-Errors: [message:"$idEvent (String) is missing"  extensions:{code:INVALID_ARGUMENT} message:"$name is not expected (did you mean idEvent?)"  extensions:{code:INVALID_ARGUMENT}]
-sources: input [3691B] 
-I1207 23:16:23.143777   20280 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 13e8] ExecuteGraphql query GetEvent: succeeded. 
+Variables Set: [idEvent]
+Errors: [message:"$idEvent is not expected"  extensions:{code:INVALID_ARGUMENT}]
+sources: input [5444B] 
+I1208 15:55:06.413299   21416 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 20f6] ExecuteGraphql mutation CreateEventDefault: succeeded. 
+I1208 15:55:19.242431   21416 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 20f6] ExecuteGraphql query listEventsInOrder: succeeded. 
+I1208 16:59:01.837740   21416 load.go:31] Reloading schema and connectors...
+W1208 16:59:01.925569   21416 control.go:88] [projects/emulator/locations/emulator/services/appwebrenuevo f720] connector "example" has errors: example/queries.gql:103:94: Unknown type "DateTime".
+example/queries.gql:104:3: Cannot query field "event_update" on type "Query".
+
+sources: example/mutations.gql [3045B] example/queries.gql [2855B] 
+I1208 16:59:01.925569   21416 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo f720] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3045B] example/queries.gql [2855B] 
+E1208 16:59:01.926082   21416 load.go:73] Could not load sources: 
+Errors: example/queries.gql:103:94: Unknown type "DateTime".
+example/queries.gql:104:3: Cannot query field "event_update" on type "Query".
+I1208 16:59:01.927651   21416 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: prelude.gql [94538B] main\relation.gql [2666B] main\query.gql [1188B] main\mutation.gql [3194B] main\input.gql [7322B] 
+I1208 16:59:01.927651   21416 load.go:74] Finished reloading
+I1208 17:01:31.837140   21416 load.go:31] Reloading schema and connectors...
+W1208 17:01:31.916259   21416 control.go:88] [projects/emulator/locations/emulator/services/appwebrenuevo 3c76] connector "example" has errors: example/mutations.gql:82:94: Unknown type "DateTime".
+example/mutations.gql:83:3: Cannot query field "event_update" on type "Query".
+example/queries.gql:103:94: Unknown type "DateTime".
+example/queries.gql:104:3: Cannot query field "event_update" on type "Query".
+example/queries.gql:103:1: There can be only one operation named "updateEvent".
+
+sources: example/queries.gql [2855B] example/mutations.gql [3503B] 
+I1208 17:01:31.916259   21416 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 3c76] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3503B] example/queries.gql [2855B] 
+E1208 17:01:31.916259   21416 load.go:73] Could not load sources: 
+Errors: example/mutations.gql:82:94: Unknown type "DateTime".
+example/mutations.gql:83:3: Cannot query field "event_update" on type "Query".
+example/queries.gql:103:94: Unknown type "DateTime".
+example/queries.gql:104:3: Cannot query field "event_update" on type "Query".
+example/queries.gql:103:1: There can be only one operation named "updateEvent".
+I1208 17:01:31.917800   21416 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: prelude.gql [94538B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] main\mutation.gql [3194B] 
+I1208 17:01:31.917800   21416 load.go:74] Finished reloading
+I1208 17:01:41.837534   21416 load.go:31] Reloading schema and connectors...
+W1208 17:01:41.918067   21416 control.go:88] [projects/emulator/locations/emulator/services/appwebrenuevo 9dca] connector "example" has errors: example/mutations.gql:82:97: Unknown type "DateTime".
+example/mutations.gql:89:18: Variable "$eventDate" of type "DateTime" used in position expecting type "Timestamp".
+example/mutations.gql:92:5: Cannot query field "idEvent" on type "Event_KeyOutput".
+example/mutations.gql:93:5: Cannot query field "name" on type "Event_KeyOutput".
+example/mutations.gql:94:5: Cannot query field "imageUrl" on type "Event_KeyOutput".
+example/mutations.gql:95:5: Cannot query field "description" on type "Event_KeyOutput".
+example/mutations.gql:96:5: Cannot query field "eventDate" on type "Event_KeyOutput".
+example/mutations.gql:83:3: Field "event_update" must not have a selection since type "Event_KeyOutput" has no subfields.
+example/queries.gql:103:94: Unknown type "DateTime".
+example/queries.gql:104:3: Cannot query field "event_update" on type "Query".
+example/queries.gql:103:1: There can be only one operation named "updateEvent".
+
+sources: example/queries.gql [2855B] example/mutations.gql [3506B] 
+I1208 17:01:41.918067   21416 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 9dca] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3506B] example/queries.gql [2855B] 
+E1208 17:01:41.918067   21416 load.go:73] Could not load sources: 
+Errors: example/mutations.gql:82:97: Unknown type "DateTime".
+example/mutations.gql:89:18: Variable "$eventDate" of type "DateTime" used in position expecting type "Timestamp".
+example/mutations.gql:92:5: Cannot query field "idEvent" on type "Event_KeyOutput".
+example/mutations.gql:93:5: Cannot query field "name" on type "Event_KeyOutput".
+example/mutations.gql:94:5: Cannot query field "imageUrl" on type "Event_KeyOutput".
+example/mutations.gql:95:5: Cannot query field "description" on type "Event_KeyOutput".
+example/mutations.gql:96:5: Cannot query field "eventDate" on type "Event_KeyOutput".
+example/mutations.gql:83:3: Field "event_update" must not have a selection since type "Event_KeyOutput" has no subfields.
+example/queries.gql:103:94: Unknown type "DateTime".
+example/queries.gql:104:3: Cannot query field "event_update" on type "Query".
+example/queries.gql:103:1: There can be only one operation named "updateEvent".
+I1208 17:01:41.919622   21416 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: prelude.gql [94538B] main\query.gql [1188B] main\mutation.gql [3194B] main\input.gql [7322B] main\relation.gql [2666B] 
+I1208 17:01:41.919622   21416 load.go:74] Finished reloading
+I1208 17:01:51.837712   21416 load.go:31] Reloading schema and connectors...
+W1208 17:01:51.914026   21416 control.go:88] [projects/emulator/locations/emulator/services/appwebrenuevo 5b14] connector "example" has errors: example/mutations.gql:82:97: Unknown type "DateTime".
+example/mutations.gql:89:18: Variable "$eventDate" of type "DateTime" used in position expecting type "Timestamp".
+example/mutations.gql:92:5: Cannot query field "idEvent" on type "Event_KeyOutput".
+example/mutations.gql:93:5: Cannot query field "name" on type "Event_KeyOutput".
+example/mutations.gql:94:5: Cannot query field "imageUrl" on type "Event_KeyOutput".
+example/mutations.gql:95:5: Cannot query field "description" on type "Event_KeyOutput".
+example/mutations.gql:96:5: Cannot query field "eventDate" on type "Event_KeyOutput".
+example/mutations.gql:83:3: Field "event_update" must not have a selection since type "Event_KeyOutput" has no subfields.
+
+sources: example/mutations.gql [3506B] example/queries.gql [2397B] 
+I1208 17:01:51.917172   21416 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 5b14] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3506B] example/queries.gql [2397B] 
+E1208 17:01:51.917694   21416 load.go:73] Could not load sources: 
+Errors: example/mutations.gql:82:97: Unknown type "DateTime".
+example/mutations.gql:89:18: Variable "$eventDate" of type "DateTime" used in position expecting type "Timestamp".
+example/mutations.gql:92:5: Cannot query field "idEvent" on type "Event_KeyOutput".
+example/mutations.gql:93:5: Cannot query field "name" on type "Event_KeyOutput".
+example/mutations.gql:94:5: Cannot query field "imageUrl" on type "Event_KeyOutput".
+example/mutations.gql:95:5: Cannot query field "description" on type "Event_KeyOutput".
+example/mutations.gql:96:5: Cannot query field "eventDate" on type "Event_KeyOutput".
+example/mutations.gql:83:3: Field "event_update" must not have a selection since type "Event_KeyOutput" has no subfields.
+I1208 17:01:51.918746   21416 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: prelude.gql [94538B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] main\mutation.gql [3194B] 
+I1208 17:01:51.918746   21416 load.go:74] Finished reloading
+I1208 17:03:11.837475   21416 load.go:31] Reloading schema and connectors...
+W1208 17:03:11.913036   21416 control.go:88] [projects/emulator/locations/emulator/services/appwebrenuevo 0a42] connector "example" has errors: example/mutations.gql:82:97: Unknown type "DateTime".
+example/mutations.gql:89:18: Variable "$eventDate" of type "DateTime" used in position expecting type "Timestamp".
+example/mutations.gql:92:5: Cannot query field "idEvent" on type "Event_KeyOutput".
+example/mutations.gql:93:5: Cannot query field "name" on type "Event_KeyOutput".
+example/mutations.gql:94:5: Cannot query field "imageUrl" on type "Event_KeyOutput".
+example/mutations.gql:95:5: Cannot query field "description" on type "Event_KeyOutput".
+example/mutations.gql:96:5: Cannot query field "eventDate" on type "Event_KeyOutput".
+example/mutations.gql:83:3: Field "event_update" must not have a selection since type "Event_KeyOutput" has no subfields.
+
+sources: example/mutations.gql [3506B] example/queries.gql [2398B] 
+I1208 17:03:11.913036   21416 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 0a42] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3506B] example/queries.gql [2398B] 
+E1208 17:03:11.913036   21416 load.go:73] Could not load sources: 
+Errors: example/mutations.gql:82:97: Unknown type "DateTime".
+example/mutations.gql:89:18: Variable "$eventDate" of type "DateTime" used in position expecting type "Timestamp".
+example/mutations.gql:92:5: Cannot query field "idEvent" on type "Event_KeyOutput".
+example/mutations.gql:93:5: Cannot query field "name" on type "Event_KeyOutput".
+example/mutations.gql:94:5: Cannot query field "imageUrl" on type "Event_KeyOutput".
+example/mutations.gql:95:5: Cannot query field "description" on type "Event_KeyOutput".
+example/mutations.gql:96:5: Cannot query field "eventDate" on type "Event_KeyOutput".
+example/mutations.gql:83:3: Field "event_update" must not have a selection since type "Event_KeyOutput" has no subfields.
+I1208 17:03:11.914602   21416 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: main\mutation.gql [3194B] prelude.gql [94538B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] 
+I1208 17:03:11.914602   21416 load.go:74] Finished reloading
+I1208 17:03:21.838380   21416 load.go:31] Reloading schema and connectors...
+W1208 17:03:21.912137   21416 control.go:88] [projects/emulator/locations/emulator/services/appwebrenuevo 1299] connector "example" has errors: example/mutations.gql:82:97: Unknown type "DateTime".
+example/mutations.gql:89:18: Variable "$eventDate" of type "DateTime" used in position expecting type "Timestamp".
+example/mutations.gql:92:5: Cannot query field "idEvent" on type "Event_KeyOutput".
+example/mutations.gql:93:5: Cannot query field "name" on type "Event_KeyOutput".
+example/mutations.gql:94:5: Cannot query field "imageUrl" on type "Event_KeyOutput".
+example/mutations.gql:95:5: Cannot query field "description" on type "Event_KeyOutput".
+example/mutations.gql:96:5: Cannot query field "eventDate" on type "Event_KeyOutput".
+example/mutations.gql:83:3: Field "event_update" must not have a selection since type "Event_KeyOutput" has no subfields.
+
+sources: example/mutations.gql [3506B] example/queries.gql [2397B] 
+I1208 17:03:21.912137   21416 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 1299] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3506B] example/queries.gql [2397B] 
+E1208 17:03:21.912137   21416 load.go:73] Could not load sources: 
+Errors: example/mutations.gql:82:97: Unknown type "DateTime".
+example/mutations.gql:89:18: Variable "$eventDate" of type "DateTime" used in position expecting type "Timestamp".
+example/mutations.gql:92:5: Cannot query field "idEvent" on type "Event_KeyOutput".
+example/mutations.gql:93:5: Cannot query field "name" on type "Event_KeyOutput".
+example/mutations.gql:94:5: Cannot query field "imageUrl" on type "Event_KeyOutput".
+example/mutations.gql:95:5: Cannot query field "description" on type "Event_KeyOutput".
+example/mutations.gql:96:5: Cannot query field "eventDate" on type "Event_KeyOutput".
+example/mutations.gql:83:3: Field "event_update" must not have a selection since type "Event_KeyOutput" has no subfields.
+I1208 17:03:21.913725   21416 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: prelude.gql [94538B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] main\mutation.gql [3194B] 
+I1208 17:03:21.913725   21416 load.go:74] Finished reloading
+I1208 17:04:31.838389   21416 load.go:31] Reloading schema and connectors...
+I1208 17:04:31.912404   21416 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 5482] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3096B] example/queries.gql [2397B] 
+I1208 17:04:31.918131   21416 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+I1208 17:04:31.924518   21416 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: main\mutation.gql [3194B] main\input.gql [7322B] prelude.gql [94538B] main\relation.gql [2666B] main\query.gql [1188B] 
+I1208 17:04:31.928168   21416 collector.go:107] connector "example" javascriptSdk wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+Generated sources: index.cjs.js [2908B] .guides/config.json [236B] esm\index.esm.js [2589B] esm\package.json [17B] package.json [853B] react\esm\package.json [17B] react\README.md [27579B] .guides/usage.md [2261B] .guides/setup.md [1682B] index.d.ts [3735B] README.md [20911B] react\index.d.ts [1988B] react\package.json [460B] react\index.cjs.js [1721B] react\esm\index.esm.js [1631B] 
+I1208 17:04:31.932347   21416 installsdk.go:86] Running command: C:\Users\jdieg\AppData\Roaming\npm\pnpm.cmd link src\dataconnect-generated
+E1208 17:04:32.199232   21416 installsdk.go:88] Failed to install package: exit status 1
+I1208 17:04:32.199232   21416 load.go:109] Finished reloading
+I1208 17:05:31.841001   21416 load.go:31] Reloading schema and connectors...
+I1208 17:05:31.935151   21416 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo d430] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/queries.gql [2398B] example/mutations.gql [3096B] 
+I1208 17:05:31.941141   21416 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+I1208 17:05:31.948952   21416 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: main\mutation.gql [3194B] prelude.gql [94538B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] 
+I1208 17:05:31.953714   21416 collector.go:107] connector "example" javascriptSdk wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+Generated sources: esm\index.esm.js [2589B] README.md [20911B] index.cjs.js [2908B] react\esm\package.json [17B] react\esm\index.esm.js [1631B] .guides/usage.md [2261B] .guides/setup.md [1682B] .guides/config.json [236B] esm\package.json [17B] package.json [853B] react\index.d.ts [1988B] react\package.json [460B] react\index.cjs.js [1721B] react\README.md [27579B] index.d.ts [3735B] 
+I1208 17:05:31.959045   21416 installsdk.go:86] Running command: C:\Users\jdieg\AppData\Roaming\npm\pnpm.cmd link src\dataconnect-generated
+E1208 17:05:32.291466   21416 installsdk.go:88] Failed to install package: exit status 1
+I1208 17:05:32.291789   21416 load.go:109] Finished reloading
+I1208 17:07:11.837739   21416 load.go:31] Reloading schema and connectors...
+I1208 17:07:11.883619   21416 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo f571] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3045B] example/queries.gql [2398B] 
+I1208 17:07:11.888498   21416 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+I1208 17:07:11.895651   21416 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: prelude.gql [94538B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] main\mutation.gql [3194B] 
+I1208 17:07:11.899334   21416 collector.go:107] connector "example" javascriptSdk wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+Generated sources: index.cjs.js [2908B] react\index.d.ts [1988B] react\index.cjs.js [1721B] react\README.md [27579B] esm\index.esm.js [2589B] package.json [853B] .guides/setup.md [1682B] react\esm\index.esm.js [1631B] .guides/usage.md [2261B] .guides/config.json [236B] README.md [20911B] react\package.json [460B] react\esm\package.json [17B] index.d.ts [3735B] esm\package.json [17B] 
+I1208 17:07:11.904318   21416 installsdk.go:86] Running command: C:\Users\jdieg\AppData\Roaming\npm\pnpm.cmd link src\dataconnect-generated
+E1208 17:07:12.156013   21416 installsdk.go:88] Failed to install package: exit status 1
+I1208 17:07:12.156013   21416 load.go:109] Finished reloading
