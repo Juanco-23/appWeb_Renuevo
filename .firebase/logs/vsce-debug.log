@@ -1987,3 +1987,409 @@ I1208 17:07:11.190895   20736 load.go:109] Finished reloading
  {"metadata":{"emulator":{"name":"dataconnect"},"message":"E1208 17:07:11.190895   20736 installsdk.go:88] Failed to install package: exit status 1\nI1208 17:07:11.190895   20736 load.go:109] Finished reloading\n"}}
 [info] [Firebase Plugin] Stopping SQL Connect toolkit
 [warn] !  SQL Connect Emulator has exited upon receiving signal: SIGINT 
+[debug] [2026-12-08T22:07:28.387Z] [Firebase Plugin] Activating Firebase extension.
+[info] [Firebase Plugin] Checked firebase-tools, is up to date!
+[debug] [2026-12-08T22:07:30.634Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2026-12-08T22:07:30.637Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-08T22:07:30.638Z] > authorizing via signed-in user (j.diego.db@gmail.com)
+[debug] [2026-12-08T22:07:30.641Z] Checked if tokens are valid: false, expires at: 1796764729637
+[debug] [2026-12-08T22:07:30.641Z] Checked if tokens are valid: false, expires at: 1796764729637
+[debug] [2026-12-08T22:07:30.641Z] > refreshing access token with scopes: []
+[debug] [2026-12-08T22:07:30.643Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-08T22:07:30.643Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-08T22:07:30.653Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[info] [Firebase Plugin] Starting SQL Connect toolkit (version 3.4.29) on port 50001
+[debug] [2026-12-08T22:07:31.139Z] I1208 17:07:31.124092   11572 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo ac09] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/queries.gql [2398B] example/mutations.gql [3045B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:07:31.124092   11572 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo ac09] UpdateResources(): done\nMain schema: sources: schema/schema.gql [252B] \nConnector \"example\": sources: example/queries.gql [2398B] example/mutations.gql [3045B] \n"}}
+[debug] [2026-12-08T22:07:31.139Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2026-12-08T22:07:31.139Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2026-12-08T22:07:31.140Z] Starting SQL Connect Emulator with command {"binary":"C:\\Users\\jdieg\\.cache\\firebase\\emulators\\dataconnect-emulator-3.4.29.exe","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting SQL Connect Emulator with command {\"binary\":\"C:\\\\Users\\\\jdieg\\\\.cache\\\\firebase\\\\emulators\\\\dataconnect-emulator-3.4.29.exe\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: SQL Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"SQL Connect Emulator logging to \u001b[1mdataconnect-debug.log\u001b[22m"}}
+[debug] [2026-12-08T22:07:31.220Z] I1208 17:07:31.177733   20244 load.go:31] Reloading schema and connectors...
+I1208 17:07:31.210529   20244 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo dc2d] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3045B] example/queries.gql [2398B] 
+I1208 17:07:31.217313   20244 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:07:31.177733   20244 load.go:31] Reloading schema and connectors...\nI1208 17:07:31.210529   20244 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo dc2d] UpdateResources(): done\nMain schema: sources: schema/schema.gql [252B] \nConnector \"example\": sources: example/mutations.gql [3045B] example/queries.gql [2398B] \nI1208 17:07:31.217313   20244 codegen.go:102] [connector \"example\" javascriptSdk] Generating sources into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\src\\\\dataconnect-generated\"\n"}}
+[debug] [2026-12-08T22:07:31.234Z] I1208 17:07:31.225437   20244 collector.go:107] schema extensions wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: prelude.gql [94538B] main\query.gql [1188B] main\mutation.gql [3194B] main\input.gql [7322B] main\relation.gql [2666B] 
+I1208 17:07:31.230495   20244 collector.go:107] connector "example" javascriptSdk wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+Generated sources: index.d.ts [3735B] esm\index.esm.js [2589B] react\index.d.ts [1988B] .guides/config.json [236B] esm\package.json [17B] index.cjs.js [2908B] package.json [853B] react\package.json [460B] react\esm\package.json [17B] react\index.cjs.js [1721B] .guides/setup.md [1682B] README.md [20911B] react\README.md [27579B] .guides/usage.md [2261B] react\esm\index.esm.js [1631B] 
+I1208 17:07:31.234008   20244 installsdk.go:86] Running command: C:\Users\jdieg\AppData\Roaming\npm\pnpm.cmd link src\dataconnect-generated
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:07:31.225437   20244 collector.go:107] schema extensions wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\dataconnect\\\\.dataconnect\\\\schema\"\nGenerated sources: prelude.gql [94538B] main\\query.gql [1188B] main\\mutation.gql [3194B] main\\input.gql [7322B] main\\relation.gql [2666B] \nI1208 17:07:31.230495   20244 collector.go:107] connector \"example\" javascriptSdk wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\src\\\\dataconnect-generated\"\nGenerated sources: index.d.ts [3735B] esm\\index.esm.js [2589B] react\\index.d.ts [1988B] .guides/config.json [236B] esm\\package.json [17B] index.cjs.js [2908B] package.json [853B] react\\package.json [460B] react\\esm\\package.json [17B] react\\index.cjs.js [1721B] .guides/setup.md [1682B] README.md [20911B] react\\README.md [27579B] .guides/usage.md [2261B] react\\esm\\index.esm.js [1631B] \nI1208 17:07:31.234008   20244 installsdk.go:86] Running command: C:\\Users\\jdieg\\AppData\\Roaming\\npm\\pnpm.cmd link src\\dataconnect-generated\n"}}
+[debug] [2026-12-08T22:07:31.262Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-08T22:07:31.262Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-08T22:07:31.289Z] [Firebase Plugin] User found:  j.diego.db@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2026-12-08T22:07:31.290Z] Checked if tokens are valid: true, expires at: 1796771250262
+[debug] [2026-12-08T22:07:31.291Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-12-08T22:07:31.596Z] E1208 17:07:31.596843   20244 installsdk.go:88] Failed to install package: exit status 1
+I1208 17:07:31.596843   20244 load.go:109] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"E1208 17:07:31.596843   20244 installsdk.go:88] Failed to install package: exit status 1\nI1208 17:07:31.596843   20244 load.go:109] Finished reloading\n"}}
+[debug] [2026-12-08T22:07:31.607Z] I1208 17:07:31.607402   20244 dev.go:103] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:07:31.607402   20244 dev.go:103] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[debug] [2026-12-08T22:07:31.691Z] I1208 17:07:31.691815   20244 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo dc2d] ExecuteGraphqlRead query IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:07:31.691815   20244 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo dc2d] ExecuteGraphqlRead query IntrospectionQuery: succeeded. \n"}}
+[debug] [2026-12-08T22:07:32.029Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-12-08T22:07:32.029Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2026-12-08T22:30:41.598Z] I1208 17:30:41.600621   20244 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:30:41.600621   20244 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2026-12-08T22:30:41.603Z] W1208 17:30:41.604776   20244 control.go:88] [projects/emulator/locations/emulator/services/appwebrenuevo e7f8] connector "example" has errors: example/mutations.gql:90:1: Expected Name, found }
+
+sources: example/queries.gql [2398B] example/mutations.gql [3475B] 
+I1208 17:30:41.604776   20244 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo e7f8] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3475B] example/queries.gql [2398B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"W1208 17:30:41.604776   20244 control.go:88] [projects/emulator/locations/emulator/services/appwebrenuevo e7f8] connector \"example\" has errors: example/mutations.gql:90:1: Expected Name, found }\n\nsources: example/queries.gql [2398B] example/mutations.gql [3475B] \nI1208 17:30:41.604776   20244 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo e7f8] UpdateResources(): done\nMain schema: sources: schema/schema.gql [252B] \nConnector \"example\": sources: example/mutations.gql [3475B] example/queries.gql [2398B] \n"}}
+[debug] [2026-12-08T22:30:41.603Z] E1208 17:30:41.604776   20244 load.go:73] Could not load sources: 
+Errors: example/mutations.gql:90:1: Expected Name, found }
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"E1208 17:30:41.604776   20244 load.go:73] Could not load sources: \nErrors: example/mutations.gql:90:1: Expected Name, found }\n"}}
+[debug] [2026-12-08T22:30:41.604Z] I1208 17:30:41.606336   20244 collector.go:107] schema extensions wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: main\relation.gql [2666B] main\query.gql [1188B] prelude.gql [94538B] main\mutation.gql [3194B] main\input.gql [7322B] 
+I1208 17:30:41.606336   20244 load.go:74] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:30:41.606336   20244 collector.go:107] schema extensions wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\dataconnect\\\\.dataconnect\\\\schema\"\nGenerated sources: main\\relation.gql [2666B] main\\query.gql [1188B] prelude.gql [94538B] main\\mutation.gql [3194B] main\\input.gql [7322B] \nI1208 17:30:41.606336   20244 load.go:74] Finished reloading\n"}}
+[debug] [2026-12-08T22:31:51.600Z] I1208 17:31:51.600763   20244 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:31:51.600763   20244 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2026-12-08T22:31:51.605Z] W1208 17:31:51.604930   20244 control.go:88] [projects/emulator/locations/emulator/services/appwebrenuevo 01ff] connector "example" has errors: example/mutations.gql:82:97: Unknown type "DateTime".
+example/mutations.gql:83:5: Cannot query field "event_udate" on type "Mutation". Did you mean "event_update", "event_delete", "event_upsert", or "event_updateMany"?
+
+sources: example/mutations.gql [3476B] example/queries.gql [2398B] 
+I1208 17:31:51.604930   20244 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 01ff] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/queries.gql [2398B] example/mutations.gql [3476B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"W1208 17:31:51.604930   20244 control.go:88] [projects/emulator/locations/emulator/services/appwebrenuevo 01ff] connector \"example\" has errors: example/mutations.gql:82:97: Unknown type \"DateTime\".\nexample/mutations.gql:83:5: Cannot query field \"event_udate\" on type \"Mutation\". Did you mean \"event_update\", \"event_delete\", \"event_upsert\", or \"event_updateMany\"?\n\nsources: example/mutations.gql [3476B] example/queries.gql [2398B] \nI1208 17:31:51.604930   20244 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 01ff] UpdateResources(): done\nMain schema: sources: schema/schema.gql [252B] \nConnector \"example\": sources: example/queries.gql [2398B] example/mutations.gql [3476B] \n"}}
+[debug] [2026-12-08T22:31:51.605Z] E1208 17:31:51.605445   20244 load.go:73] Could not load sources: 
+Errors: example/mutations.gql:82:97: Unknown type "DateTime".
+example/mutations.gql:83:5: Cannot query field "event_udate" on type "Mutation". Did you mean "event_update", "event_delete", "event_upsert", or "event_updateMany"?
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"E1208 17:31:51.605445   20244 load.go:73] Could not load sources: \nErrors: example/mutations.gql:82:97: Unknown type \"DateTime\".\nexample/mutations.gql:83:5: Cannot query field \"event_udate\" on type \"Mutation\". Did you mean \"event_update\", \"event_delete\", \"event_upsert\", or \"event_updateMany\"?\n"}}
+[debug] [2026-12-08T22:31:51.606Z] I1208 17:31:51.606999   20244 collector.go:107] schema extensions wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: prelude.gql [94538B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] main\mutation.gql [3194B] 
+I1208 17:31:51.606999   20244 load.go:74] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:31:51.606999   20244 collector.go:107] schema extensions wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\dataconnect\\\\.dataconnect\\\\schema\"\nGenerated sources: prelude.gql [94538B] main\\input.gql [7322B] main\\relation.gql [2666B] main\\query.gql [1188B] main\\mutation.gql [3194B] \nI1208 17:31:51.606999   20244 load.go:74] Finished reloading\n"}}
+[debug] [2026-12-08T22:32:51.600Z] I1208 17:32:51.601217   20244 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:32:51.601217   20244 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2026-12-08T22:32:51.605Z] W1208 17:32:51.605931   20244 control.go:88] [projects/emulator/locations/emulator/services/appwebrenuevo 3825] connector "example" has errors: example/mutations.gql:82:97: Unknown type "DateTime".
+example/mutations.gql:88:24: Variable "$eventDate" of type "DateTime" used in position expecting type "Timestamp".
+
+sources: example/mutations.gql [3477B] example/queries.gql [2398B] 
+I1208 17:32:51.605931   20244 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 3825] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3477B] example/queries.gql [2398B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"W1208 17:32:51.605931   20244 control.go:88] [projects/emulator/locations/emulator/services/appwebrenuevo 3825] connector \"example\" has errors: example/mutations.gql:82:97: Unknown type \"DateTime\".\nexample/mutations.gql:88:24: Variable \"$eventDate\" of type \"DateTime\" used in position expecting type \"Timestamp\".\n\nsources: example/mutations.gql [3477B] example/queries.gql [2398B] \nI1208 17:32:51.605931   20244 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 3825] UpdateResources(): done\nMain schema: sources: schema/schema.gql [252B] \nConnector \"example\": sources: example/mutations.gql [3477B] example/queries.gql [2398B] \n"}}
+[debug] [2026-12-08T22:32:51.605Z] E1208 17:32:51.605931   20244 load.go:73] Could not load sources: 
+Errors: example/mutations.gql:82:97: Unknown type "DateTime".
+example/mutations.gql:88:24: Variable "$eventDate" of type "DateTime" used in position expecting type "Timestamp".
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"E1208 17:32:51.605931   20244 load.go:73] Could not load sources: \nErrors: example/mutations.gql:82:97: Unknown type \"DateTime\".\nexample/mutations.gql:88:24: Variable \"$eventDate\" of type \"DateTime\" used in position expecting type \"Timestamp\".\n"}}
+[debug] [2026-12-08T22:32:51.607Z] I1208 17:32:51.607515   20244 collector.go:107] schema extensions wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: main\mutation.gql [3194B] main\input.gql [7322B] prelude.gql [94538B] main\relation.gql [2666B] main\query.gql [1188B] 
+I1208 17:32:51.607515   20244 load.go:74] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:32:51.607515   20244 collector.go:107] schema extensions wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\dataconnect\\\\.dataconnect\\\\schema\"\nGenerated sources: main\\mutation.gql [3194B] main\\input.gql [7322B] prelude.gql [94538B] main\\relation.gql [2666B] main\\query.gql [1188B] \nI1208 17:32:51.607515   20244 load.go:74] Finished reloading\n"}}
+[debug] [2026-12-08T22:35:51.600Z] I1208 17:35:51.601245   20244 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:35:51.601245   20244 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2026-12-08T22:35:51.604Z] I1208 17:35:51.605093   20244 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo c942] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3479B] example/queries.gql [2398B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:35:51.605093   20244 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo c942] UpdateResources(): done\nMain schema: sources: schema/schema.gql [252B] \nConnector \"example\": sources: example/mutations.gql [3479B] example/queries.gql [2398B] \n"}}
+[debug] [2026-12-08T22:35:51.609Z] I1208 17:35:51.610135   20244 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:35:51.610135   20244 codegen.go:102] [connector \"example\" javascriptSdk] Generating sources into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\src\\\\dataconnect-generated\"\n"}}
+[debug] [2026-12-08T22:35:51.617Z] I1208 17:35:51.617842   20244 collector.go:107] schema extensions wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: main\mutation.gql [3194B] prelude.gql [94538B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:35:51.617842   20244 collector.go:107] schema extensions wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\dataconnect\\\\.dataconnect\\\\schema\"\nGenerated sources: main\\mutation.gql [3194B] prelude.gql [94538B] main\\input.gql [7322B] main\\relation.gql [2666B] main\\query.gql [1188B] \n"}}
+[debug] [2026-12-08T22:35:51.622Z] I1208 17:35:51.622980   20244 collector.go:107] connector "example" javascriptSdk wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+Generated sources: react\index.cjs.js [2081B] react\README.md [32392B] esm\index.esm.js [3094B] package.json [853B] README.md [25546B] react\package.json [460B] react\esm\package.json [17B] react\esm\index.esm.js [1973B] index.d.ts [4638B] esm\package.json [17B] index.cjs.js [3464B] .guides/usage.md [2534B] .guides/config.json [236B] react\index.d.ts [2437B] .guides/setup.md [1682B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:35:51.622980   20244 collector.go:107] connector \"example\" javascriptSdk wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\src\\\\dataconnect-generated\"\nGenerated sources: react\\index.cjs.js [2081B] react\\README.md [32392B] esm\\index.esm.js [3094B] package.json [853B] README.md [25546B] react\\package.json [460B] react\\esm\\package.json [17B] react\\esm\\index.esm.js [1973B] index.d.ts [4638B] esm\\package.json [17B] index.cjs.js [3464B] .guides/usage.md [2534B] .guides/config.json [236B] react\\index.d.ts [2437B] .guides/setup.md [1682B] \n"}}
+[debug] [2026-12-08T22:35:51.625Z] I1208 17:35:51.626019   20244 installsdk.go:86] Running command: C:\Users\jdieg\AppData\Roaming\npm\pnpm.cmd link src\dataconnect-generated
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1208 17:35:51.626019   20244 installsdk.go:86] Running command: C:\\Users\\jdieg\\AppData\\Roaming\\npm\\pnpm.cmd link src\\dataconnect-generated\n"}}
+[debug] [2026-12-08T22:35:51.905Z] E1208 17:35:51.906119   20244 installsdk.go:88] Failed to install package: exit status 1
+I1208 17:35:51.906119   20244 load.go:109] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"E1208 17:35:51.906119   20244 installsdk.go:88] Failed to install package: exit status 1\nI1208 17:35:51.906119   20244 load.go:109] Finished reloading\n"}}
+[debug] [2026-12-09T00:37:09.624Z] [Firebase Plugin] Value of process.env.MONOSPACE_ENV: undefined
+[debug] [2026-12-09T00:37:09.625Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2026-12-09T00:37:09.626Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-09T00:37:09.626Z] > authorizing via signed-in user (j.diego.db@gmail.com)
+[debug] [2026-12-09T00:37:09.627Z] Checked if tokens are valid: false, expires at: 1796771250262
+[debug] [2026-12-09T00:37:09.627Z] Checked if tokens are valid: false, expires at: 1796771250262
+[debug] [2026-12-09T00:37:09.627Z] > refreshing access token with scopes: []
+[debug] [2026-12-09T00:37:09.628Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-09T00:37:09.628Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-09T00:37:09.634Z] [Firebase Plugin] Value of process.env.MONOSPACE_ENV: undefined
+[debug] [2026-12-09T00:37:09.635Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2026-12-09T00:37:09.635Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-09T00:37:09.636Z] > authorizing via signed-in user (j.diego.db@gmail.com)
+[debug] [2026-12-09T00:37:09.636Z] Checked if tokens are valid: false, expires at: 1796771250262
+[debug] [2026-12-09T00:37:09.636Z] Checked if tokens are valid: false, expires at: 1796771250262
+[debug] [2026-12-09T00:37:09.636Z] > refreshing access token with scopes: []
+[debug] [2026-12-09T00:37:09.637Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-09T00:37:09.637Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-09T00:37:09.822Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-09T00:37:09.823Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-09T00:37:09.839Z] [Firebase Plugin] User found:  j.diego.db@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2026-12-09T00:37:09.840Z] Checked if tokens are valid: true, expires at: 1796780228823
+[debug] [2026-12-09T00:37:09.841Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-12-09T00:37:09.910Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-09T00:37:09.911Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-09T00:37:09.924Z] [Firebase Plugin] User found:  j.diego.db@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2026-12-09T00:37:09.925Z] Checked if tokens are valid: true, expires at: 1796780227911
+[debug] [2026-12-09T00:37:09.925Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-12-09T00:37:10.346Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-12-09T00:37:10.347Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2026-12-09T00:37:10.437Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-12-09T00:37:10.438Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] [Firebase Plugin] Stopping SQL Connect toolkit
+[debug] [2026-12-10T00:17:47.914Z] [Firebase Plugin] Activating Firebase extension.
+[info] [Firebase Plugin] Checked firebase-tools, is up to date!
+[debug] [2026-12-10T00:17:54.834Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2026-12-10T00:17:54.836Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-10T00:17:54.836Z] > authorizing via signed-in user (j.diego.db@gmail.com)
+[debug] [2026-12-10T00:17:54.839Z] Checked if tokens are valid: false, expires at: 1796780227911
+[debug] [2026-12-10T00:17:54.839Z] Checked if tokens are valid: false, expires at: 1796780227911
+[debug] [2026-12-10T00:17:54.839Z] > refreshing access token with scopes: []
+[debug] [2026-12-10T00:17:54.841Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-10T00:17:54.841Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-10T00:17:54.851Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[info] [Firebase Plugin] Starting SQL Connect toolkit (version 3.4.29) on port 50001
+[debug] [2026-12-10T00:17:55.907Z] I1209 19:17:55.903918   20332 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 20f8] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3479B] example/queries.gql [2398B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1209 19:17:55.903918   20332 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 20f8] UpdateResources(): done\nMain schema: sources: schema/schema.gql [252B] \nConnector \"example\": sources: example/mutations.gql [3479B] example/queries.gql [2398B] \n"}}
+[debug] [2026-12-10T00:17:55.908Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2026-12-10T00:17:55.908Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2026-12-10T00:17:55.908Z] Starting SQL Connect Emulator with command {"binary":"C:\\Users\\jdieg\\.cache\\firebase\\emulators\\dataconnect-emulator-3.4.29.exe","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting SQL Connect Emulator with command {\"binary\":\"C:\\\\Users\\\\jdieg\\\\.cache\\\\firebase\\\\emulators\\\\dataconnect-emulator-3.4.29.exe\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: SQL Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"SQL Connect Emulator logging to \u001b[1mdataconnect-debug.log\u001b[22m"}}
+[debug] [2026-12-10T00:17:55.991Z] I1209 19:17:55.948239   17028 load.go:31] Reloading schema and connectors...
+I1209 19:17:55.975997   17028 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 29ba] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3479B] example/queries.gql [2398B] 
+I1209 19:17:55.987235   17028 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1209 19:17:55.948239   17028 load.go:31] Reloading schema and connectors...\nI1209 19:17:55.975997   17028 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 29ba] UpdateResources(): done\nMain schema: sources: schema/schema.gql [252B] \nConnector \"example\": sources: example/mutations.gql [3479B] example/queries.gql [2398B] \nI1209 19:17:55.987235   17028 codegen.go:102] [connector \"example\" javascriptSdk] Generating sources into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\src\\\\dataconnect-generated\"\n"}}
+[debug] [2026-12-10T00:17:56.027Z] I1209 19:17:56.002023   17028 collector.go:107] schema extensions wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: prelude.gql [94538B] main\query.gql [1188B] main\mutation.gql [3194B] main\input.gql [7322B] main\relation.gql [2666B] 
+I1209 19:17:56.010377   17028 collector.go:107] connector "example" javascriptSdk wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+Generated sources: react\esm\package.json [17B] react\esm\index.esm.js [1973B] esm\package.json [17B] README.md [25546B] react\package.json [460B] react\index.cjs.js [2081B] .guides/usage.md [2534B] index.d.ts [4638B] index.cjs.js [3464B] package.json [853B] .guides/setup.md [1682B] esm\index.esm.js [3094B] react\index.d.ts [2437B] react\README.md [32392B] .guides/config.json [236B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1209 19:17:56.002023   17028 collector.go:107] schema extensions wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\dataconnect\\\\.dataconnect\\\\schema\"\nGenerated sources: prelude.gql [94538B] main\\query.gql [1188B] main\\mutation.gql [3194B] main\\input.gql [7322B] main\\relation.gql [2666B] \nI1209 19:17:56.010377   17028 collector.go:107] connector \"example\" javascriptSdk wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\src\\\\dataconnect-generated\"\nGenerated sources: react\\esm\\package.json [17B] react\\esm\\index.esm.js [1973B] esm\\package.json [17B] README.md [25546B] react\\package.json [460B] react\\index.cjs.js [2081B] .guides/usage.md [2534B] index.d.ts [4638B] index.cjs.js [3464B] package.json [853B] .guides/setup.md [1682B] esm\\index.esm.js [3094B] react\\index.d.ts [2437B] react\\README.md [32392B] .guides/config.json [236B] \n"}}
+[debug] [2026-12-10T00:17:56.048Z] I1209 19:17:56.040842   17028 installsdk.go:86] Running command: C:\Users\jdieg\AppData\Roaming\npm\pnpm.cmd link src\dataconnect-generated
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1209 19:17:56.040842   17028 installsdk.go:86] Running command: C:\\Users\\jdieg\\AppData\\Roaming\\npm\\pnpm.cmd link src\\dataconnect-generated\n"}}
+[debug] [2026-12-10T00:17:56.210Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-10T00:17:56.211Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-10T00:17:56.237Z] [Firebase Plugin] User found:  j.diego.db@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2026-12-10T00:17:56.238Z] Checked if tokens are valid: true, expires at: 1796865475211
+[debug] [2026-12-10T00:17:56.239Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-12-10T00:17:56.787Z] E1209 19:17:56.786581   17028 installsdk.go:88] Failed to install package: exit status 1
+I1209 19:17:56.786581   17028 load.go:109] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"E1209 19:17:56.786581   17028 installsdk.go:88] Failed to install package: exit status 1\nI1209 19:17:56.786581   17028 load.go:109] Finished reloading\n"}}
+[debug] [2026-12-10T00:17:56.801Z] I1209 19:17:56.797946   17028 dev.go:103] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1209 19:17:56.797946   17028 dev.go:103] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[debug] [2026-12-10T00:17:56.955Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-12-10T00:17:56.956Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2026-12-10T00:17:56.968Z] I1209 19:17:56.970775   17028 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 29ba] ExecuteGraphqlRead query IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1209 19:17:56.970775   17028 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 29ba] ExecuteGraphqlRead query IntrospectionQuery: succeeded. \n"}}
+[debug] [2026-12-10T04:42:43.249Z] [Firebase Plugin] Value of process.env.MONOSPACE_ENV: undefined
+[debug] [2026-12-10T04:42:43.250Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2026-12-10T04:42:43.259Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-10T04:42:43.260Z] > authorizing via signed-in user (j.diego.db@gmail.com)
+[debug] [2026-12-10T04:42:43.260Z] Checked if tokens are valid: false, expires at: 1796865475211
+[debug] [2026-12-10T04:42:43.261Z] Checked if tokens are valid: false, expires at: 1796865475211
+[debug] [2026-12-10T04:42:43.261Z] > refreshing access token with scopes: []
+[debug] [2026-12-10T04:42:43.262Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-10T04:42:43.262Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-10T04:42:43.269Z] [Firebase Plugin] Value of process.env.MONOSPACE_ENV: undefined
+[debug] [2026-12-10T04:42:43.270Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2026-12-10T04:42:43.270Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-10T04:42:43.270Z] > authorizing via signed-in user (j.diego.db@gmail.com)
+[debug] [2026-12-10T04:42:43.271Z] Checked if tokens are valid: false, expires at: 1796865475211
+[debug] [2026-12-10T04:42:43.271Z] Checked if tokens are valid: false, expires at: 1796865475211
+[debug] [2026-12-10T04:42:43.271Z] > refreshing access token with scopes: []
+[debug] [2026-12-10T04:42:43.272Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-10T04:42:43.272Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-10T04:42:43.422Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-10T04:42:43.422Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-10T04:42:43.442Z] [Firebase Plugin] User found:  j.diego.db@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2026-12-10T04:42:43.444Z] Checked if tokens are valid: true, expires at: 1796881362422
+[debug] [2026-12-10T04:42:43.444Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-12-10T04:42:43.451Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-10T04:42:43.452Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-10T04:42:43.466Z] [Firebase Plugin] User found:  j.diego.db@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2026-12-10T04:42:43.467Z] Checked if tokens are valid: true, expires at: 1796881362452
+[debug] [2026-12-10T04:42:43.467Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-12-10T04:42:43.839Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-12-10T04:42:43.839Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2026-12-10T04:42:43.960Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-12-10T04:42:43.960Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] [Firebase Plugin] Stopping SQL Connect toolkit
+[warn] !  SQL Connect Emulator has exited upon receiving signal: SIGINT 
+[debug] [2026-12-10T23:16:43.949Z] [Firebase Plugin] Activating Firebase extension.
+[info] [Firebase Plugin] Checked firebase-tools, is up to date!
+[debug] [2026-12-10T23:16:51.042Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2026-12-10T23:16:51.044Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-10T23:16:51.045Z] > authorizing via signed-in user (j.diego.db@gmail.com)
+[debug] [2026-12-10T23:16:51.047Z] Checked if tokens are valid: false, expires at: 1796881362452
+[debug] [2026-12-10T23:16:51.048Z] Checked if tokens are valid: false, expires at: 1796881362452
+[debug] [2026-12-10T23:16:51.048Z] > refreshing access token with scopes: []
+[debug] [2026-12-10T23:16:51.050Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-10T23:16:51.050Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-10T23:16:51.060Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[info] [Firebase Plugin] Starting SQL Connect toolkit (version 3.4.30) on port 50001
+[info] i  dataconnect: downloading dataconnect-emulator-3.4.30.exe... {"metadata":{"emulator":{"name":"dataconnect"},"message":"downloading dataconnect-emulator-3.4.30.exe..."}}
+[debug] [2026-12-10T23:16:51.650Z] >>> [apiv2][query] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-windows-amd64-v3.4.30 
+[debug] [2026-12-10T23:16:52.094Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-10T23:16:52.094Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-10T23:16:52.122Z] [Firebase Plugin] User found:  j.diego.db@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2026-12-10T23:16:52.123Z] Checked if tokens are valid: true, expires at: 1796948211095
+[debug] [2026-12-10T23:16:52.124Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-12-10T23:16:52.145Z] <<< [apiv2][status] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-windows-amd64-v3.4.30 200
+[debug] [2026-12-10T23:16:52.146Z] <<< [apiv2][body] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-windows-amd64-v3.4.30 [stream]
+[debug] [2026-12-10T23:16:52.763Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-12-10T23:16:52.764Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] i  dataconnect: Removing outdated emulator files: dataconnect-emulator-3.4.28.exe {"metadata":{"emulator":{"name":"dataconnect"},"message":"Removing outdated emulator files: dataconnect-emulator-3.4.28.exe"}}
+[info] i  dataconnect: Removing outdated emulator files: dataconnect-emulator-3.4.29.exe {"metadata":{"emulator":{"name":"dataconnect"},"message":"Removing outdated emulator files: dataconnect-emulator-3.4.29.exe"}}
+[debug] [2026-12-10T23:16:54.064Z] I1210 18:16:54.060482   18116 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo e535] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/queries.gql [2398B] example/mutations.gql [3479B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 18:16:54.060482   18116 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo e535] UpdateResources(): done\nMain schema: sources: schema/schema.gql [252B] \nConnector \"example\": sources: example/queries.gql [2398B] example/mutations.gql [3479B] \n"}}
+[debug] [2026-12-10T23:16:54.065Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2026-12-10T23:16:54.065Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2026-12-10T23:16:54.065Z] Starting SQL Connect Emulator with command {"binary":"C:\\Users\\jdieg\\.cache\\firebase\\emulators\\dataconnect-emulator-3.4.30.exe","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting SQL Connect Emulator with command {\"binary\":\"C:\\\\Users\\\\jdieg\\\\.cache\\\\firebase\\\\emulators\\\\dataconnect-emulator-3.4.30.exe\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: SQL Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"SQL Connect Emulator logging to \u001b[1mdataconnect-debug.log\u001b[22m"}}
+[debug] [2026-12-10T23:16:54.117Z] I1210 18:16:54.099140   16680 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 18:16:54.099140   16680 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2026-12-10T23:16:54.123Z] I1210 18:16:54.116549   16680 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo b2e3] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3479B] example/queries.gql [2398B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 18:16:54.116549   16680 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo b2e3] UpdateResources(): done\nMain schema: sources: schema/schema.gql [252B] \nConnector \"example\": sources: example/mutations.gql [3479B] example/queries.gql [2398B] \n"}}
+[debug] [2026-12-10T23:16:54.129Z] I1210 18:16:54.126896   16680 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 18:16:54.126896   16680 codegen.go:102] [connector \"example\" javascriptSdk] Generating sources into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\src\\\\dataconnect-generated\"\n"}}
+[debug] [2026-12-10T23:16:54.137Z] I1210 18:16:54.137149   16680 collector.go:107] schema extensions wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] prelude.gql [94538B] main\mutation.gql [3194B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 18:16:54.137149   16680 collector.go:107] schema extensions wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\dataconnect\\\\.dataconnect\\\\schema\"\nGenerated sources: main\\input.gql [7322B] main\\relation.gql [2666B] main\\query.gql [1188B] prelude.gql [94538B] main\\mutation.gql [3194B] \n"}}
+[debug] [2026-12-10T23:16:54.143Z] I1210 18:16:54.143834   16680 collector.go:107] connector "example" javascriptSdk wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+Generated sources: index.d.ts [4638B] index.cjs.js [3464B] react\README.md [32392B] .guides/setup.md [1682B] .guides/config.json [236B] esm\package.json [17B] package.json [853B] react\index.cjs.js [2081B] react\esm\index.esm.js [1973B] react\index.d.ts [2437B] react\package.json [460B] react\esm\package.json [17B] .guides/usage.md [2534B] esm\index.esm.js [3094B] README.md [25546B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 18:16:54.143834   16680 collector.go:107] connector \"example\" javascriptSdk wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\src\\\\dataconnect-generated\"\nGenerated sources: index.d.ts [4638B] index.cjs.js [3464B] react\\README.md [32392B] .guides/setup.md [1682B] .guides/config.json [236B] esm\\package.json [17B] package.json [853B] react\\index.cjs.js [2081B] react\\esm\\index.esm.js [1973B] react\\index.d.ts [2437B] react\\package.json [460B] react\\esm\\package.json [17B] .guides/usage.md [2534B] esm\\index.esm.js [3094B] README.md [25546B] \n"}}
+[debug] [2026-12-10T23:16:54.163Z] I1210 18:16:54.165176   16680 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+I1210 18:16:54.165176   16680 load.go:109] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 18:16:54.165176   16680 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation\nI1210 18:16:54.165176   16680 load.go:109] Finished reloading\n"}}
+[debug] [2026-12-10T23:16:54.169Z] I1210 18:16:54.171580   16680 dev.go:103] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 18:16:54.171580   16680 dev.go:103] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[debug] [2026-12-10T23:16:54.311Z] I1210 18:16:54.313309   16680 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo b2e3] ExecuteGraphqlRead query IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 18:16:54.313309   16680 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo b2e3] ExecuteGraphqlRead query IntrospectionQuery: succeeded. \n"}}
+[info] [Firebase Plugin] Stopping SQL Connect toolkit
+[debug] [2026-12-10T23:58:33.708Z] [Firebase Plugin] Activating Firebase extension.
+[info] [Firebase Plugin] Checked firebase-tools, is up to date!
+[debug] [2026-12-10T23:58:35.453Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2026-12-10T23:58:35.460Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-10T23:58:35.460Z] > authorizing via signed-in user (j.diego.db@gmail.com)
+[debug] [2026-12-10T23:58:35.463Z] Checked if tokens are valid: true, expires at: 1796948211095
+[debug] [2026-12-10T23:58:35.463Z] Checked if tokens are valid: true, expires at: 1796948211095
+[debug] [2026-12-10T23:58:35.463Z] [Firebase Plugin] User found:  j.diego.db@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2026-12-10T23:58:35.464Z] Checked if tokens are valid: true, expires at: 1796948211095
+[debug] [2026-12-10T23:58:35.465Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-12-10T23:58:35.473Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[info] [Firebase Plugin] Starting SQL Connect toolkit (version 3.4.30) on port 50001
+[debug] [2026-12-10T23:58:35.804Z] I1210 18:58:35.804713    2112 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 29f7] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3479B] example/queries.gql [2398B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 18:58:35.804713    2112 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 29f7] UpdateResources(): done\nMain schema: sources: schema/schema.gql [252B] \nConnector \"example\": sources: example/mutations.gql [3479B] example/queries.gql [2398B] \n"}}
+[debug] [2026-12-10T23:58:35.805Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2026-12-10T23:58:35.805Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2026-12-10T23:58:35.805Z] Starting SQL Connect Emulator with command {"binary":"C:\\Users\\jdieg\\.cache\\firebase\\emulators\\dataconnect-emulator-3.4.30.exe","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting SQL Connect Emulator with command {\"binary\":\"C:\\\\Users\\\\jdieg\\\\.cache\\\\firebase\\\\emulators\\\\dataconnect-emulator-3.4.30.exe\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: SQL Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"SQL Connect Emulator logging to \u001b[1mdataconnect-debug.log\u001b[22m"}}
+[debug] [2026-12-10T23:58:35.899Z] I1210 18:58:35.850411    5912 load.go:31] Reloading schema and connectors...
+I1210 18:58:35.882505    5912 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo f0bc] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3479B] example/queries.gql [2398B] 
+I1210 18:58:35.890153    5912 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+I1210 18:58:35.900095    5912 collector.go:107] schema extensions wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: main\relation.gql [2666B] main\query.gql [1188B] main\mutation.gql [3194B] prelude.gql [94538B] main\input.gql [7322B] 
+I1210 18:58:35.905915    5912 collector.go:107] connector "example" javascriptSdk wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+Generated sources: esm\package.json [17B] react\index.d.ts [2437B] index.d.ts [4638B] package.json [853B] react\index.cjs.js [2081B] react\esm\index.esm.js [1973B] .guides/setup.md [1682B] index.cjs.js [3464B] README.md [25546B] react\package.json [460B] react\esm\package.json [17B] react\README.md [32392B] .guides/usage.md [2534B] .guides/config.json [236B] esm\index.esm.js [3094B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 18:58:35.850411    5912 load.go:31] Reloading schema and connectors...\nI1210 18:58:35.882505    5912 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo f0bc] UpdateResources(): done\nMain schema: sources: schema/schema.gql [252B] \nConnector \"example\": sources: example/mutations.gql [3479B] example/queries.gql [2398B] \nI1210 18:58:35.890153    5912 codegen.go:102] [connector \"example\" javascriptSdk] Generating sources into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\src\\\\dataconnect-generated\"\nI1210 18:58:35.900095    5912 collector.go:107] schema extensions wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\dataconnect\\\\.dataconnect\\\\schema\"\nGenerated sources: main\\relation.gql [2666B] main\\query.gql [1188B] main\\mutation.gql [3194B] prelude.gql [94538B] main\\input.gql [7322B] \nI1210 18:58:35.905915    5912 collector.go:107] connector \"example\" javascriptSdk wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\src\\\\dataconnect-generated\"\nGenerated sources: esm\\package.json [17B] react\\index.d.ts [2437B] index.d.ts [4638B] package.json [853B] react\\index.cjs.js [2081B] react\\esm\\index.esm.js [1973B] .guides/setup.md [1682B] index.cjs.js [3464B] README.md [25546B] react\\package.json [460B] react\\esm\\package.json [17B] react\\README.md [32392B] .guides/usage.md [2534B] .guides/config.json [236B] esm\\index.esm.js [3094B] \n"}}
+[debug] [2026-12-10T23:58:35.913Z] I1210 18:58:35.906439    5912 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+I1210 18:58:35.906439    5912 load.go:109] Finished reloading
+I1210 18:58:35.914165    5912 dev.go:103] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 18:58:35.906439    5912 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation\nI1210 18:58:35.906439    5912 load.go:109] Finished reloading\nI1210 18:58:35.914165    5912 dev.go:103] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[debug] [2026-12-10T23:58:36.190Z] I1210 18:58:36.197242    5912 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo f0bc] ExecuteGraphqlRead query IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 18:58:36.197242    5912 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo f0bc] ExecuteGraphqlRead query IntrospectionQuery: succeeded. \n"}}
+[debug] [2026-12-10T23:58:36.307Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-12-10T23:58:36.307Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] [Firebase Plugin] Stopping SQL Connect toolkit
+[warn] !  SQL Connect Emulator has exited upon receiving signal: SIGINT 
+[debug] [2026-12-11T00:08:13.624Z] [Firebase Plugin] Activating Firebase extension.
+[info] [Firebase Plugin] Checked firebase-tools, is up to date!
+[debug] [2026-12-11T00:08:20.004Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2026-12-11T00:08:20.011Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-11T00:08:20.012Z] > authorizing via signed-in user (j.diego.db@gmail.com)
+[debug] [2026-12-11T00:08:20.015Z] Checked if tokens are valid: false, expires at: 1796948211095
+[debug] [2026-12-11T00:08:20.016Z] Checked if tokens are valid: false, expires at: 1796948211095
+[debug] [2026-12-11T00:08:20.016Z] > refreshing access token with scopes: []
+[debug] [2026-12-11T00:08:20.018Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-11T00:08:20.018Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-11T00:08:20.029Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[info] [Firebase Plugin] Starting SQL Connect toolkit (version 3.4.30) on port 50001
+[debug] [2026-12-11T00:08:20.998Z] I1210 19:08:20.991455    3432 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo f293] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3479B] example/queries.gql [2398B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 19:08:20.991455    3432 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo f293] UpdateResources(): done\nMain schema: sources: schema/schema.gql [252B] \nConnector \"example\": sources: example/mutations.gql [3479B] example/queries.gql [2398B] \n"}}
+[debug] [2026-12-11T00:08:20.999Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2026-12-11T00:08:20.999Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2026-12-11T00:08:20.999Z] Starting SQL Connect Emulator with command {"binary":"C:\\Users\\jdieg\\.cache\\firebase\\emulators\\dataconnect-emulator-3.4.30.exe","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting SQL Connect Emulator with command {\"binary\":\"C:\\\\Users\\\\jdieg\\\\.cache\\\\firebase\\\\emulators\\\\dataconnect-emulator-3.4.30.exe\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: SQL Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"SQL Connect Emulator logging to \u001b[1mdataconnect-debug.log\u001b[22m"}}
+[debug] [2026-12-11T00:08:21.205Z] I1210 19:08:21.038643   18196 load.go:31] Reloading schema and connectors...
+I1210 19:08:21.071024   18196 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 24a0] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3479B] example/queries.gql [2398B] 
+I1210 19:08:21.077850   18196 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+I1210 19:08:21.087879   18196 collector.go:107] schema extensions wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: main\mutation.gql [3194B] prelude.gql [94538B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] 
+I1210 19:08:21.097467   18196 collector.go:107] connector "example" javascriptSdk wrote into "c:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+Generated sources: react\esm\package.json [17B] react\README.md [32392B] .guides/config.json [236B] index.d.ts [4638B] index.cjs.js [3464B] react\index.cjs.js [2081B] esm\index.esm.js [3094B] README.md [25546B] react\package.json [460B] react\esm\index.esm.js [1973B] esm\package.json [17B] .guides/usage.md [2534B] .guides/setup.md [1682B] package.json [853B] react\index.d.ts [2437B] 
+I1210 19:08:21.125150   18196 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+I1210 19:08:21.125655   18196 load.go:109] Finished reloading
+I1210 19:08:21.145172   18196 dev.go:103] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 19:08:21.038643   18196 load.go:31] Reloading schema and connectors...\nI1210 19:08:21.071024   18196 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 24a0] UpdateResources(): done\nMain schema: sources: schema/schema.gql [252B] \nConnector \"example\": sources: example/mutations.gql [3479B] example/queries.gql [2398B] \nI1210 19:08:21.077850   18196 codegen.go:102] [connector \"example\" javascriptSdk] Generating sources into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\src\\\\dataconnect-generated\"\nI1210 19:08:21.087879   18196 collector.go:107] schema extensions wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\dataconnect\\\\.dataconnect\\\\schema\"\nGenerated sources: main\\mutation.gql [3194B] prelude.gql [94538B] main\\input.gql [7322B] main\\relation.gql [2666B] main\\query.gql [1188B] \nI1210 19:08:21.097467   18196 collector.go:107] connector \"example\" javascriptSdk wrote into \"c:\\\\Users\\\\jdieg\\\\Documents\\\\Universidad\\\\Practicas_II\\\\PagWeb_Renuevo\\\\app_web_renuevo\\\\src\\\\dataconnect-generated\"\nGenerated sources: react\\esm\\package.json [17B] react\\README.md [32392B] .guides/config.json [236B] index.d.ts [4638B] index.cjs.js [3464B] react\\index.cjs.js [2081B] esm\\index.esm.js [3094B] README.md [25546B] react\\package.json [460B] react\\esm\\index.esm.js [1973B] esm\\package.json [17B] .guides/usage.md [2534B] .guides/setup.md [1682B] package.json [853B] react\\index.d.ts [2437B] \nI1210 19:08:21.125150   18196 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation\nI1210 19:08:21.125655   18196 load.go:109] Finished reloading\nI1210 19:08:21.145172   18196 dev.go:103] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[debug] [2026-12-11T00:08:21.489Z] I1210 19:08:21.485400   18196 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 24a0] ExecuteGraphqlRead query IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 19:08:21.485400   18196 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 24a0] ExecuteGraphqlRead query IntrospectionQuery: succeeded. \n"}}
+[debug] [2026-12-11T00:08:21.562Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-11T00:08:21.562Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-11T00:08:21.585Z] [Firebase Plugin] User found:  j.diego.db@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2026-12-11T00:08:21.587Z] Checked if tokens are valid: true, expires at: 1796951300563
+[debug] [2026-12-11T00:08:21.587Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-12-11T00:08:22.120Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-12-11T00:08:22.120Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2026-12-11T00:41:55.641Z] [Firebase Plugin] Value of process.env.MONOSPACE_ENV: undefined
+[debug] [2026-12-11T00:41:55.642Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2026-12-11T00:41:55.649Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-11T00:41:55.649Z] > authorizing via signed-in user (j.diego.db@gmail.com)
+[debug] [2026-12-11T00:41:55.650Z] Checked if tokens are valid: true, expires at: 1796951300563
+[debug] [2026-12-11T00:41:55.650Z] [Firebase Plugin] User found:  j.diego.db@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2026-12-11T00:41:55.651Z] Checked if tokens are valid: true, expires at: 1796951300563
+[debug] [2026-12-11T00:41:55.652Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-12-11T00:41:55.657Z] [Firebase Plugin] Value of process.env.MONOSPACE_ENV: undefined
+[debug] [2026-12-11T00:41:55.658Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2026-12-11T00:41:55.659Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-11T00:41:55.659Z] > authorizing via signed-in user (j.diego.db@gmail.com)
+[debug] [2026-12-11T00:41:55.660Z] Checked if tokens are valid: true, expires at: 1796951300563
+[debug] [2026-12-11T00:41:55.660Z] [Firebase Plugin] User found:  j.diego.db@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2026-12-11T00:41:55.661Z] Checked if tokens are valid: true, expires at: 1796951300563
+[debug] [2026-12-11T00:41:55.662Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-12-11T00:41:56.119Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-12-11T00:41:56.119Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2026-12-11T00:41:56.216Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-12-11T00:41:56.216Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2026-12-11T00:42:16.141Z] [Firebase Plugin] Received emulators started notification. Running detection.
+[debug] [2026-12-11T00:42:16.147Z] Found emulator hub locator: {"version":"15.39.0","origins":["http://127.0.0.1:4400","http://[::1]:4400"],"pid":4436}
+[debug] [2026-12-11T00:42:16.148Z] >>> [apiv2][query] GET http://127.0.0.1:4400/emulators [none]
+[debug] [2026-12-11T00:42:16.169Z] <<< [apiv2][status] GET http://127.0.0.1:4400/emulators 200
+[debug] [2026-12-11T00:42:16.169Z] <<< [apiv2][body] GET http://127.0.0.1:4400/emulators {"hub":{"listen":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"name":"hub","host":"127.0.0.1","port":4400},"logging":{"listen":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"name":"logging","host":"127.0.0.1","port":4500},"dataconnect":{"listen":[{"address":"127.0.0.1","family":"IPv4","port":9399},{"address":"::1","family":"IPv6","port":9399}],"name":"dataconnect","host":"127.0.0.1","port":9399,"pid":6300,"timeout":10000}}
+[debug] [2026-12-11T00:42:16.338Z] I1210 19:42:16.338619   18196 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 24a0] ExecuteGraphqlRead query IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1210 19:42:16.338619   18196 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 24a0] ExecuteGraphqlRead query IntrospectionQuery: succeeded. \n"}}
