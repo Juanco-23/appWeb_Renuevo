@@ -27,6 +27,20 @@ exports.createEventDefault = function createEventDefault(dc) {
 }
 ;
 
+const createEventRef = (dcOrVars, vars) => {
+  const { dc: dcInstance, vars: inputVars} = validateArgs(connectorConfig, dcOrVars, vars, true);
+  dcInstance._useGeneratedSdk();
+  return mutationRef(dcInstance, 'createEvent', inputVars);
+}
+createEventRef.operationName = 'createEvent';
+exports.createEventRef = createEventRef;
+
+exports.createEvent = function createEvent(dcOrVars, vars) {
+  const { dc: dcInstance, vars: inputVars } = validateArgs(connectorConfig, dcOrVars, vars, true);
+  return executeMutation(createEventRef(dcInstance, inputVars));
+}
+;
+
 const updateEventRef = (dcOrVars, vars) => {
   const { dc: dcInstance, vars: inputVars} = validateArgs(connectorConfig, dcOrVars, vars, true);
   dcInstance._useGeneratedSdk();
@@ -52,6 +66,20 @@ exports.deleteEventRef = deleteEventRef;
 exports.deleteEvent = function deleteEvent(dcOrVars, vars) {
   const { dc: dcInstance, vars: inputVars } = validateArgs(connectorConfig, dcOrVars, vars, true);
   return executeMutation(deleteEventRef(dcInstance, inputVars));
+}
+;
+
+const createEventFormRef = (dcOrVars, vars) => {
+  const { dc: dcInstance, vars: inputVars} = validateArgs(connectorConfig, dcOrVars, vars, true);
+  dcInstance._useGeneratedSdk();
+  return mutationRef(dcInstance, 'createEventForm', inputVars);
+}
+createEventFormRef.operationName = 'createEventForm';
+exports.createEventFormRef = createEventFormRef;
+
+exports.createEventForm = function createEventForm(dcOrVars, vars) {
+  const { dc: dcInstance, vars: inputVars } = validateArgs(connectorConfig, dcOrVars, vars, true);
+  return executeMutation(createEventFormRef(dcInstance, inputVars));
 }
 ;
 

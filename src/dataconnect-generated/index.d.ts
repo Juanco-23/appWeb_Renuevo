@@ -11,6 +11,10 @@ export type DateString = string;
 
 
 
+export interface CreateEventData {
+  event_insert: Event_Key;
+}
+
 export interface CreateEventDefaultData {
   evento1: Event_Key;
   evento2: Event_Key;
@@ -18,6 +22,26 @@ export interface CreateEventDefaultData {
   evento4: Event_Key;
   evento5: Event_Key;
   evento6: Event_Key;
+}
+
+export interface CreateEventFormData {
+  event_insert: Event_Key;
+}
+
+export interface CreateEventFormVariables {
+  idEvent: string;
+  name: string;
+  imageUrl: string;
+  description: string;
+  eventDate: TimestampString;
+}
+
+export interface CreateEventVariables {
+  idEvent: string;
+  name: string;
+  imageUrl: string;
+  description: string;
+  eventDate: TimestampString;
 }
 
 export interface DeleteEventData {
@@ -81,6 +105,18 @@ export const createEventDefaultRef: CreateEventDefaultRef;
 export function createEventDefault(): MutationPromise<CreateEventDefaultData, undefined>;
 export function createEventDefault(dc: DataConnect): MutationPromise<CreateEventDefaultData, undefined>;
 
+interface CreateEventRef {
+  /* Allow users to create refs without passing in DataConnect */
+  (vars: CreateEventVariables): MutationRef<CreateEventData, CreateEventVariables>;
+  /* Allow users to pass in custom DataConnect instances */
+  (dc: DataConnect, vars: CreateEventVariables): MutationRef<CreateEventData, CreateEventVariables>;
+  operationName: string;
+}
+export const createEventRef: CreateEventRef;
+
+export function createEvent(vars: CreateEventVariables): MutationPromise<CreateEventData, CreateEventVariables>;
+export function createEvent(dc: DataConnect, vars: CreateEventVariables): MutationPromise<CreateEventData, CreateEventVariables>;
+
 interface UpdateEventRef {
   /* Allow users to create refs without passing in DataConnect */
   (vars: UpdateEventVariables): MutationRef<UpdateEventData, UpdateEventVariables>;
@@ -104,6 +140,18 @@ export const deleteEventRef: DeleteEventRef;
 
 export function deleteEvent(vars: DeleteEventVariables): MutationPromise<DeleteEventData, DeleteEventVariables>;
 export function deleteEvent(dc: DataConnect, vars: DeleteEventVariables): MutationPromise<DeleteEventData, DeleteEventVariables>;
+
+interface CreateEventFormRef {
+  /* Allow users to create refs without passing in DataConnect */
+  (vars: CreateEventFormVariables): MutationRef<CreateEventFormData, CreateEventFormVariables>;
+  /* Allow users to pass in custom DataConnect instances */
+  (dc: DataConnect, vars: CreateEventFormVariables): MutationRef<CreateEventFormData, CreateEventFormVariables>;
+  operationName: string;
+}
+export const createEventFormRef: CreateEventFormRef;
+
+export function createEventForm(vars: CreateEventFormVariables): MutationPromise<CreateEventFormData, CreateEventFormVariables>;
+export function createEventForm(dc: DataConnect, vars: CreateEventFormVariables): MutationPromise<CreateEventFormData, CreateEventFormVariables>;
 
 interface GetEventRef {
   /* Allow users to create refs without passing in DataConnect */

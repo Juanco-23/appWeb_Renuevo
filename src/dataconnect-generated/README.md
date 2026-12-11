@@ -14,8 +14,10 @@ This README will guide you through the process of using the generated JavaScript
   - [*listEventsInOrder*](#listeventsinorder)
 - [**Mutations**](#mutations)
   - [*CreateEventDefault*](#createeventdefault)
+  - [*createEvent*](#createevent)
   - [*updateEvent*](#updateevent)
   - [*deleteEvent*](#deleteevent)
+  - [*createEventForm*](#createeventform)
 
 # Accessing the connector
 A connector is a collection of Queries and Mutations. One SDK is generated for each connector - this SDK is generated for the connector `example`. You can find more information about connectors in the [Data Connect documentation](https://firebase.google.com/docs/data-connect#how-does).
@@ -405,6 +407,127 @@ executeMutation(ref).then((response) => {
 });
 ```
 
+## createEvent
+You can execute the `createEvent` mutation using the following action shortcut function, or by calling `executeMutation()` after calling the following `MutationRef` function, both of which are defined in [dataconnect-generated/index.d.ts](./index.d.ts):
+```typescript
+createEvent(vars: CreateEventVariables): MutationPromise<CreateEventData, CreateEventVariables>;
+
+interface CreateEventRef {
+  ...
+  /* Allow users to create refs without passing in DataConnect */
+  (vars: CreateEventVariables): MutationRef<CreateEventData, CreateEventVariables>;
+}
+export const createEventRef: CreateEventRef;
+```
+You can also pass in a `DataConnect` instance to the action shortcut function or `MutationRef` function.
+```typescript
+createEvent(dc: DataConnect, vars: CreateEventVariables): MutationPromise<CreateEventData, CreateEventVariables>;
+
+interface CreateEventRef {
+  ...
+  (dc: DataConnect, vars: CreateEventVariables): MutationRef<CreateEventData, CreateEventVariables>;
+}
+export const createEventRef: CreateEventRef;
+```
+
+If you need the name of the operation without creating a ref, you can retrieve the operation name by calling the `operationName` property on the createEventRef:
+```typescript
+const name = createEventRef.operationName;
+console.log(name);
+```
+
+### Variables
+The `createEvent` mutation requires an argument of type `CreateEventVariables`, which is defined in [dataconnect-generated/index.d.ts](./index.d.ts). It has the following fields:
+
+```typescript
+export interface CreateEventVariables {
+  idEvent: string;
+  name: string;
+  imageUrl: string;
+  description: string;
+  eventDate: TimestampString;
+}
+```
+### Return Type
+Recall that executing the `createEvent` mutation returns a `MutationPromise` that resolves to an object with a `data` property.
+
+The `data` property is an object of type `CreateEventData`, which is defined in [dataconnect-generated/index.d.ts](./index.d.ts). It has the following fields:
+```typescript
+export interface CreateEventData {
+  event_insert: Event_Key;
+}
+```
+### Using `createEvent`'s action shortcut function
+
+```typescript
+import { getDataConnect } from 'firebase/data-connect';
+import { connectorConfig, createEvent, CreateEventVariables } from '@dataconnect/generated';
+
+// The `createEvent` mutation requires an argument of type `CreateEventVariables`:
+const createEventVars: CreateEventVariables = {
+  idEvent: ..., 
+  name: ..., 
+  imageUrl: ..., 
+  description: ..., 
+  eventDate: ..., 
+};
+
+// Call the `createEvent()` function to execute the mutation.
+// You can use the `await` keyword to wait for the promise to resolve.
+const { data } = await createEvent(createEventVars);
+// Variables can be defined inline as well.
+const { data } = await createEvent({ idEvent: ..., name: ..., imageUrl: ..., description: ..., eventDate: ..., });
+
+// You can also pass in a `DataConnect` instance to the action shortcut function.
+const dataConnect = getDataConnect(connectorConfig);
+const { data } = await createEvent(dataConnect, createEventVars);
+
+console.log(data.event_insert);
+
+// Or, you can use the `Promise` API.
+createEvent(createEventVars).then((response) => {
+  const data = response.data;
+  console.log(data.event_insert);
+});
+```
+
+### Using `createEvent`'s `MutationRef` function
+
+```typescript
+import { getDataConnect, executeMutation } from 'firebase/data-connect';
+import { connectorConfig, createEventRef, CreateEventVariables } from '@dataconnect/generated';
+
+// The `createEvent` mutation requires an argument of type `CreateEventVariables`:
+const createEventVars: CreateEventVariables = {
+  idEvent: ..., 
+  name: ..., 
+  imageUrl: ..., 
+  description: ..., 
+  eventDate: ..., 
+};
+
+// Call the `createEventRef()` function to get a reference to the mutation.
+const ref = createEventRef(createEventVars);
+// Variables can be defined inline as well.
+const ref = createEventRef({ idEvent: ..., name: ..., imageUrl: ..., description: ..., eventDate: ..., });
+
+// You can also pass in a `DataConnect` instance to the `MutationRef` function.
+const dataConnect = getDataConnect(connectorConfig);
+const ref = createEventRef(dataConnect, createEventVars);
+
+// Call `executeMutation()` on the reference to execute the mutation.
+// You can use the `await` keyword to wait for the promise to resolve.
+const { data } = await executeMutation(ref);
+
+console.log(data.event_insert);
+
+// Or, you can use the `Promise` API.
+executeMutation(ref).then((response) => {
+  const data = response.data;
+  console.log(data.event_insert);
+});
+```
+
 ## updateEvent
 You can execute the `updateEvent` mutation using the following action shortcut function, or by calling `executeMutation()` after calling the following `MutationRef` function, both of which are defined in [dataconnect-generated/index.d.ts](./index.d.ts):
 ```typescript
@@ -632,6 +755,127 @@ console.log(data.event_delete);
 executeMutation(ref).then((response) => {
   const data = response.data;
   console.log(data.event_delete);
+});
+```
+
+## createEventForm
+You can execute the `createEventForm` mutation using the following action shortcut function, or by calling `executeMutation()` after calling the following `MutationRef` function, both of which are defined in [dataconnect-generated/index.d.ts](./index.d.ts):
+```typescript
+createEventForm(vars: CreateEventFormVariables): MutationPromise<CreateEventFormData, CreateEventFormVariables>;
+
+interface CreateEventFormRef {
+  ...
+  /* Allow users to create refs without passing in DataConnect */
+  (vars: CreateEventFormVariables): MutationRef<CreateEventFormData, CreateEventFormVariables>;
+}
+export const createEventFormRef: CreateEventFormRef;
+```
+You can also pass in a `DataConnect` instance to the action shortcut function or `MutationRef` function.
+```typescript
+createEventForm(dc: DataConnect, vars: CreateEventFormVariables): MutationPromise<CreateEventFormData, CreateEventFormVariables>;
+
+interface CreateEventFormRef {
+  ...
+  (dc: DataConnect, vars: CreateEventFormVariables): MutationRef<CreateEventFormData, CreateEventFormVariables>;
+}
+export const createEventFormRef: CreateEventFormRef;
+```
+
+If you need the name of the operation without creating a ref, you can retrieve the operation name by calling the `operationName` property on the createEventFormRef:
+```typescript
+const name = createEventFormRef.operationName;
+console.log(name);
+```
+
+### Variables
+The `createEventForm` mutation requires an argument of type `CreateEventFormVariables`, which is defined in [dataconnect-generated/index.d.ts](./index.d.ts). It has the following fields:
+
+```typescript
+export interface CreateEventFormVariables {
+  idEvent: string;
+  name: string;
+  imageUrl: string;
+  description: string;
+  eventDate: TimestampString;
+}
+```
+### Return Type
+Recall that executing the `createEventForm` mutation returns a `MutationPromise` that resolves to an object with a `data` property.
+
+The `data` property is an object of type `CreateEventFormData`, which is defined in [dataconnect-generated/index.d.ts](./index.d.ts). It has the following fields:
+```typescript
+export interface CreateEventFormData {
+  event_insert: Event_Key;
+}
+```
+### Using `createEventForm`'s action shortcut function
+
+```typescript
+import { getDataConnect } from 'firebase/data-connect';
+import { connectorConfig, createEventForm, CreateEventFormVariables } from '@dataconnect/generated';
+
+// The `createEventForm` mutation requires an argument of type `CreateEventFormVariables`:
+const createEventFormVars: CreateEventFormVariables = {
+  idEvent: ..., 
+  name: ..., 
+  imageUrl: ..., 
+  description: ..., 
+  eventDate: ..., 
+};
+
+// Call the `createEventForm()` function to execute the mutation.
+// You can use the `await` keyword to wait for the promise to resolve.
+const { data } = await createEventForm(createEventFormVars);
+// Variables can be defined inline as well.
+const { data } = await createEventForm({ idEvent: ..., name: ..., imageUrl: ..., description: ..., eventDate: ..., });
+
+// You can also pass in a `DataConnect` instance to the action shortcut function.
+const dataConnect = getDataConnect(connectorConfig);
+const { data } = await createEventForm(dataConnect, createEventFormVars);
+
+console.log(data.event_insert);
+
+// Or, you can use the `Promise` API.
+createEventForm(createEventFormVars).then((response) => {
+  const data = response.data;
+  console.log(data.event_insert);
+});
+```
+
+### Using `createEventForm`'s `MutationRef` function
+
+```typescript
+import { getDataConnect, executeMutation } from 'firebase/data-connect';
+import { connectorConfig, createEventFormRef, CreateEventFormVariables } from '@dataconnect/generated';
+
+// The `createEventForm` mutation requires an argument of type `CreateEventFormVariables`:
+const createEventFormVars: CreateEventFormVariables = {
+  idEvent: ..., 
+  name: ..., 
+  imageUrl: ..., 
+  description: ..., 
+  eventDate: ..., 
+};
+
+// Call the `createEventFormRef()` function to get a reference to the mutation.
+const ref = createEventFormRef(createEventFormVars);
+// Variables can be defined inline as well.
+const ref = createEventFormRef({ idEvent: ..., name: ..., imageUrl: ..., description: ..., eventDate: ..., });
+
+// You can also pass in a `DataConnect` instance to the `MutationRef` function.
+const dataConnect = getDataConnect(connectorConfig);
+const ref = createEventFormRef(dataConnect, createEventFormVars);
+
+// Call `executeMutation()` on the reference to execute the mutation.
+// You can use the `await` keyword to wait for the promise to resolve.
+const { data } = await executeMutation(ref);
+
+console.log(data.event_insert);
+
+// Or, you can use the `Promise` API.
+executeMutation(ref).then((response) => {
+  const data = response.data;
+  console.log(data.event_insert);
 });
 ```
 

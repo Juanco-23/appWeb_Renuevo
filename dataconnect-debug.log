@@ -32,3 +32,157 @@ I1210 20:59:51.717883    6300 engine.go:216] [projects/emulator/locations/emulat
 I1210 20:59:51.719207    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 50c5] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
 I1210 20:59:53.133440    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 50c5] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
 I1210 20:59:53.140343    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 50c5] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 21:05:52.323358    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 50c5] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 21:05:52.325616    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 50c5] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 21:06:10.709726    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 50c5] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 21:06:10.711382    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 50c5] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 21:20:13.635832    6300 load.go:31] Reloading schema and connectors...
+W1210 21:20:13.729551    6300 control.go:88] [projects/emulator/locations/emulator/services/appwebrenuevo f8e3] connector "example" has errors: example/mutations.gql:115:1: Expected Name, found <EOF>
+
+sources: example/queries.gql [2398B] example/mutations.gql [3917B] 
+I1210 21:20:13.729551    6300 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo f8e3] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/queries.gql [2398B] example/mutations.gql [3917B] 
+E1210 21:20:13.729551    6300 load.go:73] Could not load sources: 
+Errors: example/mutations.gql:115:1: Expected Name, found <EOF>
+I1210 21:20:13.731125    6300 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: prelude.gql [94538B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] main\mutation.gql [3194B] 
+I1210 21:20:13.731125    6300 load.go:74] Finished reloading
+I1210 21:23:33.635904    6300 load.go:31] Reloading schema and connectors...
+I1210 21:23:33.721834    6300 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 9f3e] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [3915B] example/queries.gql [2398B] 
+I1210 21:23:33.727511    6300 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+I1210 21:23:33.735628    6300 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: prelude.gql [94538B] main\mutation.gql [3194B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] 
+I1210 21:23:33.740327    6300 collector.go:107] connector "example" javascriptSdk wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+Generated sources: index.cjs.js [4056B] README.md [30323B] react\esm\package.json [17B] react\README.md [37280B] .guides/setup.md [1682B] index.d.ts [5585B] esm\package.json [17B] react\index.d.ts [2934B] react\package.json [460B] react\index.cjs.js [2457B] react\esm\index.esm.js [2327B] .guides/config.json [236B] esm\index.esm.js [3623B] package.json [853B] .guides/usage.md [2839B] 
+I1210 21:23:33.740841    6300 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+I1210 21:23:33.740841    6300 load.go:109] Finished reloading
+I1210 21:25:36.873785    6300 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 9f3e] ExecuteGraphql mutation CreateEventForm: invalid request. 
+Auth: admin
+Errors: [message:"$idEvent (String) is missing"  extensions:{code:INVALID_ARGUMENT} message:"$name (String) is missing"  extensions:{code:INVALID_ARGUMENT} message:"$imageUrl (String) is missing"  extensions:{code:INVALID_ARGUMENT} message:"$description (String) is missing"  extensions:{code:INVALID_ARGUMENT} message:"$eventDate (Timestamp) is missing"  extensions:{code:INVALID_ARGUMENT}]
+sources: input [6315B] 
+I1210 21:26:28.819242    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 9f3e] ExecuteGraphql mutation CreateEventForm: succeeded. 
+I1210 21:26:51.357172    6300 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 9f3e] ExecuteGraphql query listEventsInOrder: invalid request. 
+Auth: admin
+
+Variables Set: [description eventDate idEvent imageUrl name]
+Errors: [message:"$imageUrl is not expected"  extensions:{code:INVALID_ARGUMENT} message:"$description is not expected"  extensions:{code:INVALID_ARGUMENT} message:"$eventDate is not expected"  extensions:{code:INVALID_ARGUMENT} message:"$idEvent is not expected"  extensions:{code:INVALID_ARGUMENT} message:"$name is not expected"  extensions:{code:INVALID_ARGUMENT}]
+sources: input [6315B] 
+I1210 21:27:00.965291    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 9f3e] ExecuteGraphql query listEventsInOrder: succeeded. 
+I1210 21:31:23.636632    6300 load.go:31] Reloading schema and connectors...
+I1210 21:31:23.735197    6300 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/queries.gql [2398B] example/mutations.gql [3915B] 
+I1210 21:31:23.740906    6300 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+I1210 21:31:23.748332    6300 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: prelude.gql [94538B] main\mutation.gql [3194B] main\input.gql [7322B] main\relation.gql [2666B] main\query.gql [1188B] 
+I1210 21:31:23.753582    6300 collector.go:107] connector "example" javascriptSdk wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+Generated sources: react\esm\index.esm.js [2327B] esm\package.json [17B] react\esm\package.json [17B] .guides/setup.md [1682B] index.d.ts [5585B] esm\index.esm.js [3623B] package.json [853B] react\index.d.ts [2934B] react\package.json [460B] .guides/config.json [236B] react\README.md [37280B] .guides/usage.md [2839B] index.cjs.js [4056B] README.md [30323B] react\index.cjs.js [2457B] 
+I1210 21:31:23.754845    6300 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+I1210 21:31:23.754845    6300 load.go:109] Finished reloading
+I1210 23:00:20.906203    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:00:20.909833    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:00:20.913346    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:00:20.915300    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:01:22.631983    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteMutation mutation createEventForm: succeeded. Connector: example
+I1210 23:01:54.761115    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:01:54.762370    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:01:54.762876    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:01:54.764785    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:08:24.035306    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteMutation mutation createEventForm: succeeded. Connector: example
+I1210 23:08:33.056821    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:08:33.060706    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:08:33.062307    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:08:33.063737    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:09:05.813807    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:09:05.816320    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:09:05.817969    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:09:05.818996    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:24:26.948480    6300 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: invalid request. 
+Auth: admin
+Errors: [message:"$idEvent (String) is missing"  extensions:{code:INVALID_ARGUMENT}]
+sources: input [6315B] 
+I1210 23:24:58.960242    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:25:06.382995    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:25:13.508626    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:25:19.042470    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:25:25.211215    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:25:32.622727    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:25:37.099026    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:25:40.935957    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:25:44.784312    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:25:50.842696    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:25:55.723368    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:26:00.123025    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:26:10.973275    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:26:10.974944    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:26:10.975976    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:26:10.977188    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:26:27.992512    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:26:29.573512    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:26:29.992694    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:26:30.192329    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:26:30.343352    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:26:35.026293    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:26:39.748365    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:26:41.933423    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:26:42.116909    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteGraphql mutation deleteEvent: succeeded. 
+I1210 23:26:53.139190    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:26:53.141278    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:26:53.142745    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:26:53.144293    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:26:54.083153    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:26:54.084196    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:26:54.084701    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:26:54.085493    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 30a9] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:30:03.635460    6300 load.go:31] Reloading schema and connectors...
+I1210 23:30:03.720228    6300 control.go:113] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] UpdateResources(): done
+Main schema: sources: schema/schema.gql [252B] 
+Connector "example": sources: example/mutations.gql [4335B] example/queries.gql [2398B] 
+I1210 23:30:03.724864    6300 codegen.go:102] [connector "example" javascriptSdk] Generating sources into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+I1210 23:30:03.735413    6300 collector.go:107] schema extensions wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\dataconnect\\.dataconnect\\schema"
+Generated sources: main\relation.gql [2666B] prelude.gql [94538B] main\query.gql [1188B] main\mutation.gql [3194B] main\input.gql [7322B] 
+I1210 23:30:03.740656    6300 collector.go:107] connector "example" javascriptSdk wrote into "C:\\Users\\jdieg\\Documents\\Universidad\\Practicas_II\\PagWeb_Renuevo\\app_web_renuevo\\src\\dataconnect-generated"
+Generated sources: react\package.json [460B] .guides/setup.md [1682B] .guides/config.json [236B] package.json [853B] react\index.d.ts [3383B] react\esm\package.json [17B] react\index.cjs.js [2817B] react\README.md [42028B] esm\index.esm.js [4128B] index.cjs.js [4612B] README.md [34860B] react\esm\index.esm.js [2669B] .guides/usage.md [3112B] esm\package.json [17B] index.d.ts [6456B] 
+I1210 23:30:03.741233    6300 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+I1210 23:30:03.741233    6300 load.go:109] Finished reloading
+I1210 23:33:34.403563    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:33:34.406068    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:33:34.409121    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:33:34.410983    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:34:10.613667    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteMutation mutation createEventForm: succeeded. Connector: example
+I1210 23:34:14.574172    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:34:14.575067    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:34:14.575573    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:34:14.576167    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:57:05.579101    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:57:05.580264    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:57:13.035119    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:57:13.036621    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:57:42.407721    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1210 23:57:42.409958    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:03:39.597267    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:03:39.598620    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:06:16.350760    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:06:16.351938    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:08:00.334209    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:08:00.335247    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:12:05.379486    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:12:05.379991    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:12:06.000735    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:12:06.001241    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:12:06.668845    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:12:06.669661    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:12:07.201598    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:12:07.202103    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:12:57.491394    6300 engine.go:218] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteGraphql mutation CreateEventDefault: invalid request. 
+Auth: admin
+
+Variables Set: [idEvent]
+Errors: [message:"$idEvent is not expected"  extensions:{code:INVALID_ARGUMENT}]
+sources: input [6735B] 
+I1211 00:13:00.043251    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteGraphql mutation CreateEventDefault: succeeded. 
+I1211 00:13:24.765675    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
+I1211 00:13:24.766406    6300 engine.go:216] [projects/emulator/locations/emulator/services/appwebrenuevo 810b] ExecuteQuery query listEventsInOrder: succeeded. Connector: example
